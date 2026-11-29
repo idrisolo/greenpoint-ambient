@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "headline": {
     "title": "Lightscape at Brooklyn Botanic Garden",
     "body": "A walk-through light show among the garden's trees and paths, open now through Jan 3. Bundle up and book a timed ticket.",
     "meta": "Brooklyn Botanic Garden · ticketed",
-    "day": "2026-11-28",
+    "day": "2026-11-29",
     "until": "2027-01-03",
     "url": "https://www.bbg.org/lightscape"
   },
@@ -16,7 +16,7 @@
       "meta": "Brooklyn Museum · admission",
       "place": "Brooklyn Museum, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-11-27",
+      "day": "2026-11-29",
       "until": "2026-12-06",
       "url": "https://brooklynmuseum.org/exhibitions/iris-van-herpen"
     },
@@ -27,7 +27,7 @@
       "meta": "MCNY · admission",
       "place": "Museum of the City of New York, East Harlem",
       "boro": "Manhattan",
-      "day": "2026-11-27",
+      "day": "2026-11-29",
       "until": "2027-04-25",
       "url": "https://www.mcny.org/press-release-after-dark"
     },
@@ -59,17 +59,6 @@
     },
     {
       "cat": "holiday",
-      "title": "Shop Small Greenpoint Fall Retail Crawl",
-      "body": "Pick up a passport at any participating shop and collect stamps across 60-plus Greenpoint businesses over nine days.",
-      "meta": "Greenpoint shops · passport",
-      "place": "Greenpoint shops, Greenpoint",
-      "boro": "Brooklyn",
-      "day": "2026-11-28",
-      "until": "2026-12-06",
-      "url": "https://www.nycforfree.co/events/shop-small-greenpoint-fall-crawl"
-    },
-    {
-      "cat": "holiday",
       "title": "Bryant Park Tree Lighting",
       "body": "The park's Christmas tree is lit at 5:30 PM on Tuesday, Dec 1, with the Winter Village rink and shops already open around it.",
       "meta": "Free · Winter Village",
@@ -88,31 +77,22 @@
       "meta": "80 Pearl St · browse free",
       "place": "80 Pearl Street, DUMBO",
       "boro": "Brooklyn",
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "until": "2026-12-20",
       "url": "https://secretnyc.co/?p=416029"
     },
     {
       "cat": "holiday",
       "title": "Greenpointers Holiday Market",
-      "body": "The neighborhood blog's annual one-day market of local designers, food stalls and mulled wine, listed for Sunday, Dec 6 at the Greenpoint Loft.",
-      "meta": "67 West St · check site for details",
+      "body": "The neighborhood blog's annual market: 65-plus local makers, food, $5 drinks, workshops and live music, Sunday Dec 6.",
+      "meta": "67 West St, 5th Fl · 1 to 7 PM",
       "place": "Greenpoint Loft, Greenpoint",
       "boro": "Brooklyn",
       "day": "2026-12-06",
       "until": "2026-12-06",
-      "url": "https://greenpointers.com/greenpointers-markets/"
-    },
-    {
-      "cat": "holiday",
-      "title": "Skate at Domino Park",
-      "body": "The waterfront rink under the Williamsburg Bridge is open for its third season, through Feb 21, with the Manhattan skyline as backdrop.",
-      "meta": "Weekend skate from $17 for NYC residents",
-      "place": "Domino Park, Williamsburg",
-      "boro": "Brooklyn",
-      "day": "2026-11-28",
-      "until": "2027-02-21",
-      "url": "https://dominopark.com/ice-skating"
+      "url": "https://greenpointers.com/2026/11/25/less-scrolling-more-strolling-the-greenpointers-analog-holiday-market-is-coming-december-6/",
+      "time24": "13:00",
+      "timeText": "1:00 PM"
     },
     {
       "cat": "holiday",
@@ -121,18 +101,44 @@
       "meta": "Queens County Farm Museum · ticketed",
       "place": "Queens County Farm Museum, Floral Park",
       "boro": "Queens",
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "time24": "17:00",
       "timeText": "5:00 PM",
       "until": "2027-01-03",
       "url": "https://qns.com/2026/10/winter-lantern-festival-queens-2026/"
+    },
+    {
+      "cat": "holiday",
+      "title": "Rockefeller Center Christmas Tree Lighting",
+      "body": "The tree is lit Wednesday, Dec 2, 7 to 10 PM. Not ticketed; watch from the streets around the plaza.",
+      "meta": "Free · crowds expected",
+      "place": "Rockefeller Center, Midtown",
+      "boro": "Manhattan",
+      "day": "2026-12-02",
+      "time24": "19:00",
+      "timeText": "7:00 PM",
+      "until": "2026-12-02",
+      "url": "https://secretnyc.co/rockefeller-center-christmas-tree-2026-details/"
+    },
+    {
+      "cat": "music",
+      "title": "The Brooklyn Nutcracker",
+      "body": "Brooklyn Ballet's retelling of Tchaikovsky with hip hop and contemporary dance. Dec 12, 13, 19 and 20.",
+      "meta": "About 2 hours · tickets on sale",
+      "place": "The Theater at City Tech, Downtown Brooklyn",
+      "boro": "Brooklyn",
+      "day": "2026-12-12",
+      "time24": "19:00",
+      "timeText": "7:00 PM",
+      "until": "2026-12-20",
+      "url": "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker"
     }
   ],
   "facts": [
     {
       "c": "Brooklyn music",
       "t": "Music Hall of Williamsburg, which opened as Northsix in 2001, loses its lease at the end of 2026 and will close, though shows are booked through the year.",
-      "src": "https://secretnyc.co/brooklyn-music-hall-of-williamsburg-closing-after-2026/"
+      "src": "https://greenpointers.com/2025/12/19/greenpoint-this-week-zohran-visits-the-library-music-hall-of-williamsburg-closing-and-more"
     }
   ],
   "countdowns": [
@@ -162,6 +168,8 @@
     "https://dominopark.com/ice-skating",
     "https://en.wikipedia.org/wiki/Continental_Iron_Works",
     "https://filmforum.org/",
+    "https://greenpointers.com/2025/12/19/greenpoint-this-week-zohran-visits-the-library-music-hall-of-williamsburg-closing-and-more",
+    "https://greenpointers.com/2026/11/25/less-scrolling-more-strolling-the-greenpointers-analog-holiday-market-is-coming-december-6/",
     "https://greenpointers.com/greenpointers-markets/",
     "https://hyperallergic.com/hyperallergic-fall-2026-new-york-art-guide/",
     "https://nitehawkcinema.com/williamsburg/",
@@ -179,6 +187,7 @@
     "https://www.6sqft.com/bryant-parks-winter-village-opens-for-the-2026-holiday-season/",
     "https://www.amny.com/news/skate-at-domino-park-returns-to-williamsburg-for-third-season/",
     "https://www.bbg.org/lightscape",
+    "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker",
     "https://www.brooklynflea.com/Locations",
     "https://www.digitalcameraworld.com/photography/galleries-and-exhibitions/he-photographed-a-ramone-in-queens-and-blues-legends-on-a-floral-sofa-but-this-new-york-photographers-real-passion-is-everyday-people",
     "https://www.e-flux.com/criticism/6782494/laia-abril-s-on-rape-and-institutional-failure",
