@@ -1,12 +1,13 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "headline": {
-    "title": "Lightscape at Brooklyn Botanic Garden",
-    "body": "A walk-through light show among the garden's trees and paths, open now through Jan 3. Bundle up and book a timed ticket.",
-    "meta": "Brooklyn Botanic Garden · ticketed",
-    "day": "2026-11-29",
-    "until": "2027-01-03",
-    "url": "https://www.bbg.org/lightscape"
+    "title": "LCD Soundsystem opens four nights at Brooklyn Steel",
+    "body": "The band's annual NYC residency begins tonight with its 100th show, running through Dec 3. Doors at 7 PM, 16+.",
+    "meta": "Brooklyn Steel, East Williamsburg · tickets via Bowery Presents",
+    "day": "2026-11-30",
+    "timeText": "7:00 PM",
+    "until": "2026-12-03",
+    "url": "https://www.ticketnews.com/2026/10/lcd-soundsystem-brooklyn-tickets-on-sale-at-brooklyn-steel/"
   },
   "picks": [
     {
@@ -43,19 +44,6 @@
       "timeText": "8:00 PM",
       "until": "2026-11-30",
       "url": "https://songkick.com/concerts/43499904-lucy-dacus-at-music-hall-of-williamsburg"
-    },
-    {
-      "cat": "music",
-      "title": "LCD Soundsystem at Brooklyn Steel",
-      "body": "The band's annual NYC residency runs Nov 30 to Dec 3 at Brooklyn Steel, opening with the 100th show. Doors at 7 PM, 16+.",
-      "meta": "Doors 7 PM · 16+ · Bowery Presents",
-      "place": "Brooklyn Steel, East Williamsburg",
-      "boro": "Brooklyn",
-      "day": "2026-11-30",
-      "time24": "19:00",
-      "timeText": "7:00 PM",
-      "until": "2026-12-03",
-      "url": "https://www.ticketnews.com/2026/10/lcd-soundsystem-brooklyn-tickets-on-sale-at-brooklyn-steel/"
     },
     {
       "cat": "holiday",
@@ -96,19 +84,6 @@
     },
     {
       "cat": "holiday",
-      "title": "NYC Winter Lantern Festival, Queens",
-      "body": "Illuminated lantern installations at the Queens County Farm Museum, open evenings 5 to 10 PM. Timed tickets, outdoors.",
-      "meta": "Queens County Farm Museum · ticketed",
-      "place": "Queens County Farm Museum, Floral Park",
-      "boro": "Queens",
-      "day": "2026-11-29",
-      "time24": "17:00",
-      "timeText": "5:00 PM",
-      "until": "2027-01-03",
-      "url": "https://qns.com/2026/10/winter-lantern-festival-queens-2026/"
-    },
-    {
-      "cat": "holiday",
       "title": "Rockefeller Center Christmas Tree Lighting",
       "body": "The tree is lit Wednesday, Dec 2, 7 to 10 PM. Not ticketed; watch from the streets around the plaza.",
       "meta": "Free · crowds expected",
@@ -132,6 +107,28 @@
       "timeText": "7:00 PM",
       "until": "2026-12-20",
       "url": "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker"
+    },
+    {
+      "cat": "holiday",
+      "title": "Lightscape at Brooklyn Botanic Garden",
+      "body": "A walk-through light show among the garden's trees and paths, open now through Jan 3. Book a timed ticket.",
+      "meta": "Brooklyn Botanic Garden · ticketed",
+      "place": "Brooklyn Botanic Garden, Prospect Heights",
+      "boro": "Brooklyn",
+      "day": "2026-11-30",
+      "until": "2027-01-03",
+      "url": "https://www.bbg.org/lightscape"
+    },
+    {
+      "cat": "city",
+      "title": "SKATE at Domino Park",
+      "body": "The waterfront rink under the Williamsburg Bridge is in its third season, open Nov 9 through Feb 21 with skyline views.",
+      "meta": "Domino Park · ticketed, rentals extra",
+      "place": "Domino Park, Williamsburg",
+      "boro": "Brooklyn",
+      "day": "2026-11-30",
+      "until": "2027-02-21",
+      "url": "https://dominopark.com/ice-skating"
     }
   ],
   "facts": [
@@ -143,12 +140,6 @@
   ],
   "countdowns": [
     {
-      "date": "2026-11-30",
-      "title": "LCD Soundsystem 100th NYC residency show",
-      "body": "Brooklyn Steel, doors 7 PM, first of four nights through Dec 3.",
-      "url": "https://www.ticketnews.com/2026/10/lcd-soundsystem-brooklyn-tickets-on-sale-at-brooklyn-steel/"
-    },
-    {
       "date": "2026-12-01",
       "title": "Bryant Park Tree Lighting",
       "body": "Tuesday, Dec 1, 5:30 PM. Winter Village is open through Feb 28, 2027.",
@@ -159,6 +150,12 @@
       "title": "Rockefeller Center Christmas tree lighting",
       "body": "Wednesday, Dec 2, 7 to 10 PM. Not ticketed; view from the streets around the plaza.",
       "url": "https://secretnyc.co/rockefeller-center-christmas-tree-2026-details/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Hanukkah begins at sundown",
+      "body": "Chanukah 5787 runs from sundown Friday, Dec 4 to nightfall Saturday, Dec 12.",
+      "url": "https://www.hebcal.com/holidays/chanukah-2026"
     }
   ],
   "sources": [
@@ -191,6 +188,7 @@
     "https://www.brooklynflea.com/Locations",
     "https://www.digitalcameraworld.com/photography/galleries-and-exhibitions/he-photographed-a-ramone-in-queens-and-blues-legends-on-a-floral-sofa-but-this-new-york-photographers-real-passion-is-everyday-people",
     "https://www.e-flux.com/criticism/6782494/laia-abril-s-on-rape-and-institutional-failure",
+    "https://www.hebcal.com/holidays/chanukah-2026",
     "https://www.mcny.org/press-release-after-dark",
     "https://www.nybg.org/",
     "https://www.nycforfree.co/events/shop-small-greenpoint-fall-crawl",
