@@ -1,15 +1,28 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "headline": {
-    "title": "LCD Soundsystem opens four nights at Brooklyn Steel",
-    "body": "The band's annual NYC residency begins tonight with its 100th show, running through Dec 3. Doors at 7 PM, 16+.",
-    "meta": "Brooklyn Steel, East Williamsburg · tickets via Bowery Presents",
-    "day": "2026-11-30",
-    "timeText": "7:00 PM",
-    "until": "2026-12-03",
-    "url": "https://www.ticketnews.com/2026/10/lcd-soundsystem-brooklyn-tickets-on-sale-at-brooklyn-steel/"
+    "title": "Bryant Park tree lighting, tonight at 5:30",
+    "body": "The park's Christmas tree lights up tonight with the Winter Village rink and shops already open around it. Free, and early is better.",
+    "meta": "Bryant Park, Midtown · free",
+    "day": "2026-12-01",
+    "timeText": "5:30 PM",
+    "until": "2026-12-01",
+    "url": "https://secretnyc.co/bryant-park-winter-village-opening-tree-lighting-2026/"
   },
   "picks": [
+    {
+      "cat": "music",
+      "title": "LCD Soundsystem at Brooklyn Steel",
+      "body": "The band's annual NYC residency continues through Dec 3. Doors at 7 PM, 16+.",
+      "meta": "Brooklyn Steel · tickets via Bowery Presents",
+      "place": "Brooklyn Steel, East Williamsburg",
+      "boro": "Brooklyn",
+      "day": "2026-12-01",
+      "time24": "19:00",
+      "timeText": "7:00 PM",
+      "until": "2026-12-03",
+      "url": "https://www.ticketnews.com/2026/10/lcd-soundsystem-brooklyn-tickets-on-sale-at-brooklyn-steel/"
+    },
     {
       "cat": "art",
       "title": "Iris van Herpen: Sculpting the Senses",
@@ -31,43 +44,6 @@
       "day": "2026-11-29",
       "until": "2027-04-25",
       "url": "https://www.mcny.org/press-release-after-dark"
-    },
-    {
-      "cat": "music",
-      "title": "Lucy Dacus at Music Hall of Williamsburg",
-      "body": "The indie songwriter plays the 550-capacity Williamsburg room on Monday, Nov 30. Doors at 8 PM.",
-      "meta": "Doors 8 PM · tickets via Songkick",
-      "place": "Music Hall of Williamsburg, Williamsburg",
-      "boro": "Brooklyn",
-      "day": "2026-11-30",
-      "time24": "20:00",
-      "timeText": "8:00 PM",
-      "until": "2026-11-30",
-      "url": "https://songkick.com/concerts/43499904-lucy-dacus-at-music-hall-of-williamsburg"
-    },
-    {
-      "cat": "holiday",
-      "title": "Bryant Park Tree Lighting",
-      "body": "The park's Christmas tree is lit at 5:30 PM on Tuesday, Dec 1, with the Winter Village rink and shops already open around it.",
-      "meta": "Free · Winter Village",
-      "place": "Bryant Park, Midtown",
-      "boro": "Manhattan",
-      "day": "2026-12-01",
-      "time24": "17:30",
-      "timeText": "5:30 PM",
-      "until": "2026-12-01",
-      "url": "https://secretnyc.co/bryant-park-winter-village-opening-tree-lighting-2026/"
-    },
-    {
-      "cat": "food",
-      "title": "Brooklyn Flea Holiday Pop-Up, DUMBO",
-      "body": "Vintage, makers and gifts at 80 Pearl Street, opening Saturday, Nov 28 and running through Dec 20.",
-      "meta": "80 Pearl St · browse free",
-      "place": "80 Pearl Street, DUMBO",
-      "boro": "Brooklyn",
-      "day": "2026-11-29",
-      "until": "2026-12-20",
-      "url": "https://secretnyc.co/?p=416029"
     },
     {
       "cat": "holiday",
@@ -96,19 +72,6 @@
       "url": "https://secretnyc.co/rockefeller-center-christmas-tree-2026-details/"
     },
     {
-      "cat": "music",
-      "title": "The Brooklyn Nutcracker",
-      "body": "Brooklyn Ballet's retelling of Tchaikovsky with hip hop and contemporary dance. Dec 12, 13, 19 and 20.",
-      "meta": "About 2 hours · tickets on sale",
-      "place": "The Theater at City Tech, Downtown Brooklyn",
-      "boro": "Brooklyn",
-      "day": "2026-12-12",
-      "time24": "19:00",
-      "timeText": "7:00 PM",
-      "until": "2026-12-20",
-      "url": "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker"
-    },
-    {
       "cat": "holiday",
       "title": "Lightscape at Brooklyn Botanic Garden",
       "body": "A walk-through light show among the garden's trees and paths, open now through Jan 3. Book a timed ticket.",
@@ -129,6 +92,41 @@
       "day": "2026-11-30",
       "until": "2027-02-21",
       "url": "https://dominopark.com/ice-skating"
+    },
+    {
+      "cat": "art",
+      "title": "Wang's World: Photographs and Films",
+      "body": "Harvey Wang's portraits of New Yorkers and his films, free at the Bronx Documentary Center Annex. Open Thu and Fri 3 to 7, Sat 1 to 5.",
+      "meta": "Free · Thu to Sat",
+      "place": "BDC Annex, Mott Haven",
+      "boro": "the Bronx",
+      "day": "2026-12-03",
+      "until": "2027-01-10",
+      "url": "https://www.eventbrite.com/e/2001247633544"
+    },
+    {
+      "cat": "holiday",
+      "title": "Winter Lantern Festival, Queens",
+      "body": "An evening walk-through of lantern displays at Queens County Farm Museum, 5 to 10 PM, running into early January.",
+      "meta": "Ticketed · about 1 hour",
+      "place": "Queens County Farm Museum, Floral Park",
+      "boro": "Queens",
+      "day": "2026-12-01",
+      "time24": "17:00",
+      "timeText": "5:00 PM",
+      "until": "2027-01-03",
+      "url": "https://qns.com/2026/10/winter-lantern-festival-queens-2026/"
+    },
+    {
+      "cat": "music",
+      "title": "Daily Bread at Brooklyn Steel",
+      "body": "Two nights at the East Williamsburg room, Friday Dec 4 and Saturday Dec 5. Check the listing for door times.",
+      "meta": "Tickets via AXS",
+      "place": "Brooklyn Steel, East Williamsburg",
+      "boro": "Brooklyn",
+      "day": "2026-12-04",
+      "until": "2026-12-05",
+      "url": "https://www.songkick.com/concerts/43320554-daily-bread-at-brooklyn-steel"
     }
   ],
   "facts": [
@@ -140,12 +138,6 @@
   ],
   "countdowns": [
     {
-      "date": "2026-12-01",
-      "title": "Bryant Park Tree Lighting",
-      "body": "Tuesday, Dec 1, 5:30 PM. Winter Village is open through Feb 28, 2027.",
-      "url": "https://secretnyc.co/bryant-park-winter-village-opening-tree-lighting-2026/"
-    },
-    {
       "date": "2026-12-02",
       "title": "Rockefeller Center Christmas tree lighting",
       "body": "Wednesday, Dec 2, 7 to 10 PM. Not ticketed; view from the streets around the plaza.",
@@ -156,6 +148,12 @@
       "title": "Hanukkah begins at sundown",
       "body": "Chanukah 5787 runs from sundown Friday, Dec 4 to nightfall Saturday, Dec 12.",
       "url": "https://www.hebcal.com/holidays/chanukah-2026"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Greenpointers Holiday Market",
+      "body": "Sunday, Dec 6, 1 to 7 PM at 67 West St: 65-plus makers, food and music.",
+      "url": "https://greenpointers.com/2026/11/25/less-scrolling-more-strolling-the-greenpointers-analog-holiday-market-is-coming-december-6/"
     }
   ],
   "sources": [
@@ -188,11 +186,13 @@
     "https://www.brooklynflea.com/Locations",
     "https://www.digitalcameraworld.com/photography/galleries-and-exhibitions/he-photographed-a-ramone-in-queens-and-blues-legends-on-a-floral-sofa-but-this-new-york-photographers-real-passion-is-everyday-people",
     "https://www.e-flux.com/criticism/6782494/laia-abril-s-on-rape-and-institutional-failure",
+    "https://www.eventbrite.com/e/2001247633544",
     "https://www.hebcal.com/holidays/chanukah-2026",
     "https://www.mcny.org/press-release-after-dark",
     "https://www.nybg.org/",
     "https://www.nycforfree.co/events/shop-small-greenpoint-fall-crawl",
     "https://www.nycforfree.co/events/the-100th-macys-thanksgiving-day-parade",
+    "https://www.songkick.com/concerts/43320554-daily-bread-at-brooklyn-steel",
     "https://www.ticketnews.com/2026/10/lcd-soundsystem-brooklyn-tickets-on-sale-at-brooklyn-steel/",
     "https://www.wikipedia.com/wiki/Greenpoint,_NY"
   ]
