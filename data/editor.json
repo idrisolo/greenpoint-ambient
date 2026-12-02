@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "headline": {
-    "title": "Bryant Park tree lighting, tonight at 5:30",
-    "body": "The park's Christmas tree lights up tonight with the Winter Village rink and shops already open around it. Free, and early is better.",
-    "meta": "Bryant Park, Midtown · free",
-    "day": "2026-12-01",
-    "timeText": "5:30 PM",
-    "until": "2026-12-01",
-    "url": "https://secretnyc.co/bryant-park-winter-village-opening-tree-lighting-2026/"
+    "title": "Rockefeller Center tree lighting, tonight",
+    "body": "The big tree gets its lights tonight, 7 to 10 PM. It's not ticketed, so go early and watch from the streets around the plaza.",
+    "meta": "Rockefeller Center, Midtown · free, crowds expected",
+    "day": "2026-12-02",
+    "timeText": "7:00 PM",
+    "until": "2026-12-02",
+    "url": "https://secretnyc.co/rockefeller-center-christmas-tree-2026-details/"
   },
   "picks": [
     {
       "cat": "music",
       "title": "LCD Soundsystem at Brooklyn Steel",
-      "body": "The band's annual NYC residency continues through Dec 3. Doors at 7 PM, 16+.",
+      "body": "The band's annual NYC residency wraps up Dec 3. Doors at 7 PM, 16+.",
       "meta": "Brooklyn Steel · tickets via Bowery Presents",
       "place": "Brooklyn Steel, East Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-01",
+      "day": "2026-12-02",
       "time24": "19:00",
       "timeText": "7:00 PM",
       "until": "2026-12-03",
@@ -30,7 +30,7 @@
       "meta": "Brooklyn Museum · admission",
       "place": "Brooklyn Museum, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-11-29",
+      "day": "2026-12-02",
       "until": "2026-12-06",
       "url": "https://brooklynmuseum.org/exhibitions/iris-van-herpen"
     },
@@ -41,7 +41,7 @@
       "meta": "MCNY · admission",
       "place": "Museum of the City of New York, East Harlem",
       "boro": "Manhattan",
-      "day": "2026-11-29",
+      "day": "2026-12-02",
       "until": "2027-04-25",
       "url": "https://www.mcny.org/press-release-after-dark"
     },
@@ -60,25 +60,12 @@
     },
     {
       "cat": "holiday",
-      "title": "Rockefeller Center Christmas Tree Lighting",
-      "body": "The tree is lit Wednesday, Dec 2, 7 to 10 PM. Not ticketed; watch from the streets around the plaza.",
-      "meta": "Free · crowds expected",
-      "place": "Rockefeller Center, Midtown",
-      "boro": "Manhattan",
-      "day": "2026-12-02",
-      "time24": "19:00",
-      "timeText": "7:00 PM",
-      "until": "2026-12-02",
-      "url": "https://secretnyc.co/rockefeller-center-christmas-tree-2026-details/"
-    },
-    {
-      "cat": "holiday",
       "title": "Lightscape at Brooklyn Botanic Garden",
       "body": "A walk-through light show among the garden's trees and paths, open now through Jan 3. Book a timed ticket.",
       "meta": "Brooklyn Botanic Garden · ticketed",
       "place": "Brooklyn Botanic Garden, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-11-30",
+      "day": "2026-12-02",
       "until": "2027-01-03",
       "url": "https://www.bbg.org/lightscape"
     },
@@ -89,7 +76,7 @@
       "meta": "Domino Park · ticketed, rentals extra",
       "place": "Domino Park, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-11-30",
+      "day": "2026-12-02",
       "until": "2027-02-21",
       "url": "https://dominopark.com/ice-skating"
     },
@@ -105,19 +92,6 @@
       "url": "https://www.eventbrite.com/e/2001247633544"
     },
     {
-      "cat": "holiday",
-      "title": "Winter Lantern Festival, Queens",
-      "body": "An evening walk-through of lantern displays at Queens County Farm Museum, 5 to 10 PM, running into early January.",
-      "meta": "Ticketed · about 1 hour",
-      "place": "Queens County Farm Museum, Floral Park",
-      "boro": "Queens",
-      "day": "2026-12-01",
-      "time24": "17:00",
-      "timeText": "5:00 PM",
-      "until": "2027-01-03",
-      "url": "https://qns.com/2026/10/winter-lantern-festival-queens-2026/"
-    },
-    {
       "cat": "music",
       "title": "Daily Bread at Brooklyn Steel",
       "body": "Two nights at the East Williamsburg room, Friday Dec 4 and Saturday Dec 5. Check the listing for door times.",
@@ -127,22 +101,40 @@
       "day": "2026-12-04",
       "until": "2026-12-05",
       "url": "https://www.songkick.com/concerts/43320554-daily-bread-at-brooklyn-steel"
+    },
+    {
+      "cat": "holiday",
+      "title": "NYBG Holiday Train Show",
+      "body": "Model trains wind past miniature NYC landmarks made of plant parts in the conservatory. Runs through Jan 10.",
+      "meta": "NY Botanical Garden · ticketed",
+      "place": "New York Botanical Garden, Bronx",
+      "boro": "the Bronx",
+      "day": "2026-12-02",
+      "until": "2027-01-10",
+      "url": "https://www.nybg.org/"
+    },
+    {
+      "cat": "art",
+      "title": "The Brooklyn Nutcracker",
+      "body": "Brooklyn Ballet's reimagined Nutcracker: Sat Dec 12 at 7 PM, Sun Dec 13 at 3 PM, and Dec 19 and 20 at 3 PM.",
+      "meta": "Brooklyn Ballet · check ticket page for venue",
+      "place": "Brooklyn Ballet, Brooklyn",
+      "boro": "Brooklyn",
+      "day": "2026-12-12",
+      "time24": "19:00",
+      "timeText": "7:00 PM",
+      "until": "2026-12-20",
+      "url": "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker"
     }
   ],
   "facts": [
     {
-      "c": "Brooklyn music",
-      "t": "Music Hall of Williamsburg, which opened as Northsix in 2001, loses its lease at the end of 2026 and will close, though shows are booked through the year.",
-      "src": "https://greenpointers.com/2025/12/19/greenpoint-this-week-zohran-visits-the-library-music-hall-of-williamsburg-closing-and-more"
+      "c": "Greenpoint history",
+      "t": "The first bridge over Newtown Creek, the wooden Greenpoint Avenue Bridge, was built in 1850 by Neziah Bliss, the industrialist who helped develop Greenpoint.",
+      "src": "https://storymaps.arcgis.com/stories/4d38389f05a94d5e8bb67ef7e5b03b32"
     }
   ],
   "countdowns": [
-    {
-      "date": "2026-12-02",
-      "title": "Rockefeller Center Christmas tree lighting",
-      "body": "Wednesday, Dec 2, 7 to 10 PM. Not ticketed; view from the streets around the plaza.",
-      "url": "https://secretnyc.co/rockefeller-center-christmas-tree-2026-details/"
-    },
     {
       "date": "2026-12-04",
       "title": "Hanukkah begins at sundown",
@@ -154,6 +146,12 @@
       "title": "Greenpointers Holiday Market",
       "body": "Sunday, Dec 6, 1 to 7 PM at 67 West St: 65-plus makers, food and music.",
       "url": "https://greenpointers.com/2026/11/25/less-scrolling-more-strolling-the-greenpointers-analog-holiday-market-is-coming-december-6/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "The Brooklyn Nutcracker opens",
+      "body": "Brooklyn Ballet's first performance is Saturday, Dec 12 at 7 PM.",
+      "url": "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker"
     }
   ],
   "sources": [
@@ -176,6 +174,7 @@
     "https://secretnyc.co/bryant-park-winter-village-opening-tree-lighting-2026/",
     "https://secretnyc.co/rockefeller-center-christmas-tree-2026-details/",
     "https://songkick.com/concerts/43499904-lucy-dacus-at-music-hall-of-williamsburg",
+    "https://storymaps.arcgis.com/stories/4d38389f05a94d5e8bb67ef7e5b03b32",
     "https://urbanspacemarkets.com/pages/union-square",
     "https://vendorsmap.com/events/4525",
     "https://wikipedia.com/wiki/J.J._Byrne_Bridge",
