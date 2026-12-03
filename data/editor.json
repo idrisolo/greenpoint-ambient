@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "headline": {
-    "title": "Rockefeller Center tree lighting, tonight",
-    "body": "The big tree gets its lights tonight, 7 to 10 PM. It's not ticketed, so go early and watch from the streets around the plaza.",
-    "meta": "Rockefeller Center, Midtown · free, crowds expected",
-    "day": "2026-12-02",
-    "timeText": "7:00 PM",
-    "until": "2026-12-02",
-    "url": "https://secretnyc.co/rockefeller-center-christmas-tree-2026-details/"
+    "title": "Greenpointers Holiday Market, this Sunday",
+    "body": "Sunday Dec 6, 1 to 7 PM: 65-plus local makers, food, $5 drinks, workshops and live music, right on West Street in Greenpoint.",
+    "meta": "Greenpoint Loft, 67 West St, 5th Fl · listed as free",
+    "day": "2026-12-06",
+    "timeText": "1:00 PM",
+    "until": "2026-12-06",
+    "url": "https://greenpointers.com/2026/11/25/less-scrolling-more-strolling-the-greenpointers-analog-holiday-market-is-coming-december-6/"
   },
   "picks": [
     {
       "cat": "music",
       "title": "LCD Soundsystem at Brooklyn Steel",
-      "body": "The band's annual NYC residency wraps up Dec 3. Doors at 7 PM, 16+.",
+      "body": "The band's annual NYC residency wraps up tonight. Doors at 7 PM, 16+.",
       "meta": "Brooklyn Steel · tickets via Bowery Presents",
       "place": "Brooklyn Steel, East Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-02",
+      "day": "2026-12-03",
       "time24": "19:00",
       "timeText": "7:00 PM",
       "until": "2026-12-03",
@@ -30,7 +30,7 @@
       "meta": "Brooklyn Museum · admission",
       "place": "Brooklyn Museum, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-02",
+      "day": "2026-12-03",
       "until": "2026-12-06",
       "url": "https://brooklynmuseum.org/exhibitions/iris-van-herpen"
     },
@@ -41,7 +41,7 @@
       "meta": "MCNY · admission",
       "place": "Museum of the City of New York, East Harlem",
       "boro": "Manhattan",
-      "day": "2026-12-02",
+      "day": "2026-12-03",
       "until": "2027-04-25",
       "url": "https://www.mcny.org/press-release-after-dark"
     },
@@ -65,7 +65,7 @@
       "meta": "Brooklyn Botanic Garden · ticketed",
       "place": "Brooklyn Botanic Garden, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-02",
+      "day": "2026-12-03",
       "until": "2027-01-03",
       "url": "https://www.bbg.org/lightscape"
     },
@@ -76,20 +76,9 @@
       "meta": "Domino Park · ticketed, rentals extra",
       "place": "Domino Park, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-02",
+      "day": "2026-12-03",
       "until": "2027-02-21",
       "url": "https://dominopark.com/ice-skating"
-    },
-    {
-      "cat": "art",
-      "title": "Wang's World: Photographs and Films",
-      "body": "Harvey Wang's portraits of New Yorkers and his films, free at the Bronx Documentary Center Annex. Open Thu and Fri 3 to 7, Sat 1 to 5.",
-      "meta": "Free · Thu to Sat",
-      "place": "BDC Annex, Mott Haven",
-      "boro": "the Bronx",
-      "day": "2026-12-03",
-      "until": "2027-01-10",
-      "url": "https://www.eventbrite.com/e/2001247633544"
     },
     {
       "cat": "music",
@@ -103,35 +92,46 @@
       "url": "https://www.songkick.com/concerts/43320554-daily-bread-at-brooklyn-steel"
     },
     {
-      "cat": "holiday",
-      "title": "NYBG Holiday Train Show",
-      "body": "Model trains wind past miniature NYC landmarks made of plant parts in the conservatory. Runs through Jan 10.",
-      "meta": "NY Botanical Garden · ticketed",
-      "place": "New York Botanical Garden, Bronx",
-      "boro": "the Bronx",
-      "day": "2026-12-02",
-      "until": "2027-01-10",
-      "url": "https://www.nybg.org/"
+      "cat": "film",
+      "title": "Grasshopper Film at 10, at Metrograph",
+      "body": "A retrospective of the distributor's standouts starts Dec 4, with a Leviathan Q&A with Lucien Castaing-Taylor on Dec 6. More Q&As to come.",
+      "meta": "Metrograph · tickets via Metrograph",
+      "place": "Metrograph, Lower East Side",
+      "boro": "Manhattan",
+      "day": "2026-12-04",
+      "until": "2026-12-10",
+      "url": "https://metrograph.com/events/"
     },
     {
-      "cat": "art",
-      "title": "The Brooklyn Nutcracker",
-      "body": "Brooklyn Ballet's reimagined Nutcracker: Sat Dec 12 at 7 PM, Sun Dec 13 at 3 PM, and Dec 19 and 20 at 3 PM.",
-      "meta": "Brooklyn Ballet · check ticket page for venue",
-      "place": "Brooklyn Ballet, Brooklyn",
+      "cat": "food",
+      "title": "Union Square Holiday Market",
+      "body": "Heated wooden stalls with about 200 vendors, and food like coco bread sandwiches, pretzels and raclette. Open through Dec 24.",
+      "meta": "Union Square · free entry",
+      "place": "Union Square Park, Manhattan",
+      "boro": "Manhattan",
+      "day": "2026-12-03",
+      "until": "2026-12-24",
+      "url": "https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "cat": "holiday",
+      "title": "Chanukah party and concert at Greenpoint Shul",
+      "body": "The first night of Hanukkah, Friday Dec 4, with a party and concert in the neighborhood. Listed in Greenpointers' weekly guide.",
+      "meta": "Greenpoint Shul · check listing for details",
+      "place": "Greenpoint Shul, Greenpoint",
       "boro": "Brooklyn",
-      "day": "2026-12-12",
-      "time24": "19:00",
-      "timeText": "7:00 PM",
-      "until": "2026-12-20",
-      "url": "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker"
+      "day": "2026-12-04",
+      "time24": "19:30",
+      "timeText": "7:30 PM",
+      "until": "2026-12-04",
+      "url": "https://greenpointers.com/2026/12/02/stop-by-a-holiday-market-hear-live-music-and-more-whats-happening-greenpoint-12-3-9/"
     }
   ],
   "facts": [
     {
-      "c": "Greenpoint history",
-      "t": "The first bridge over Newtown Creek, the wooden Greenpoint Avenue Bridge, was built in 1850 by Neziah Bliss, the industrialist who helped develop Greenpoint.",
-      "src": "https://storymaps.arcgis.com/stories/4d38389f05a94d5e8bb67ef7e5b03b32"
+      "c": "Greenpoint",
+      "t": "Newtown Creek, the waterway on Greenpoint's edge, is one of only three federal Superfund sites in New York City.",
+      "src": "https://untappedcities.com/2016/10/24/top-10-secrets-of-newtown-creek-in-greenpoint-brooklyn/"
     }
   ],
   "countdowns": [
@@ -163,8 +163,10 @@
     "https://filmforum.org/",
     "https://greenpointers.com/2025/12/19/greenpoint-this-week-zohran-visits-the-library-music-hall-of-williamsburg-closing-and-more",
     "https://greenpointers.com/2026/11/25/less-scrolling-more-strolling-the-greenpointers-analog-holiday-market-is-coming-december-6/",
+    "https://greenpointers.com/2026/12/02/stop-by-a-holiday-market-hear-live-music-and-more-whats-happening-greenpoint-12-3-9/",
     "https://greenpointers.com/greenpointers-markets/",
     "https://hyperallergic.com/hyperallergic-fall-2026-new-york-art-guide/",
+    "https://metrograph.com/events/",
     "https://nitehawkcinema.com/williamsburg/",
     "https://qns.com/2026/10/winter-lantern-festival-queens-2026/",
     "https://queensmuseum.org/",
@@ -173,8 +175,11 @@
     "https://secretnyc.co/brooklyn-music-hall-of-williamsburg-closing-after-2026/",
     "https://secretnyc.co/bryant-park-winter-village-opening-tree-lighting-2026/",
     "https://secretnyc.co/rockefeller-center-christmas-tree-2026-details/",
+    "https://secretnyc.co/urbanspace-union-square-holiday-market-2026/",
     "https://songkick.com/concerts/43499904-lucy-dacus-at-music-hall-of-williamsburg",
     "https://storymaps.arcgis.com/stories/4d38389f05a94d5e8bb67ef7e5b03b32",
+    "https://thefilmstage.com/celebrate-10-years-of-grasshopper-film-in-exclusive-trailer-for-metrograph-retrospective/",
+    "https://untappedcities.com/2016/10/24/top-10-secrets-of-newtown-creek-in-greenpoint-brooklyn/",
     "https://urbanspacemarkets.com/pages/union-square",
     "https://vendorsmap.com/events/4525",
     "https://wikipedia.com/wiki/J.J._Byrne_Bridge",
