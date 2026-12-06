@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "headline": {
-    "title": "Greenpointers Holiday Market, tomorrow",
-    "body": "Tomorrow, 1 to 7 PM: 65-plus local makers, food, $5 drinks, workshops and live music on West Street in Greenpoint.",
+    "title": "Greenpointers Holiday Market, today",
+    "body": "Today, 1 to 7 PM: 65-plus local makers, food, $5 drinks, workshops and live music on West Street in Greenpoint.",
     "meta": "Greenpoint Loft, 67 West St, 5th Fl · listed as free",
     "day": "2026-12-06",
     "timeText": "1:00 PM",
@@ -11,31 +11,9 @@
   },
   "picks": [
     {
-      "cat": "art",
-      "title": "Iris van Herpen: Sculpting the Senses",
-      "body": "The Brooklyn Museum's show of the Dutch designer's couture, 140-plus pieces, closes Dec 6.",
-      "meta": "Brooklyn Museum · admission",
-      "place": "Brooklyn Museum, Prospect Heights",
-      "boro": "Brooklyn",
-      "day": "2026-12-05",
-      "until": "2026-12-06",
-      "url": "https://brooklynmuseum.org/exhibitions/iris-van-herpen"
-    },
-    {
-      "cat": "art",
-      "title": "The Photography Triennial: After Dark",
-      "body": "The Museum of the City of New York looks at the city's nightlife through contemporary photography. Opened Nov 20.",
-      "meta": "MCNY · admission",
-      "place": "Museum of the City of New York, East Harlem",
-      "boro": "Manhattan",
-      "day": "2026-12-05",
-      "until": "2027-04-25",
-      "url": "https://www.mcny.org/press-release-after-dark"
-    },
-    {
       "cat": "holiday",
       "title": "Greenpointers Holiday Market",
-      "body": "The neighborhood blog's annual market: 65-plus local makers, food, $5 drinks, workshops and live music, Sunday Dec 6.",
+      "body": "The neighborhood blog's annual market: 65-plus local makers, food, $5 drinks, workshops and live music. Today only.",
       "meta": "67 West St, 5th Fl · 1 to 7 PM",
       "place": "Greenpoint Loft, Greenpoint",
       "boro": "Brooklyn",
@@ -44,63 +22,6 @@
       "url": "https://greenpointers.com/2026/11/25/less-scrolling-more-strolling-the-greenpointers-analog-holiday-market-is-coming-december-6/",
       "time24": "13:00",
       "timeText": "1:00 PM"
-    },
-    {
-      "cat": "holiday",
-      "title": "Lightscape at Brooklyn Botanic Garden",
-      "body": "A walk-through light show among the garden's trees and paths, open now through Jan 3. Book a timed ticket.",
-      "meta": "Brooklyn Botanic Garden · ticketed",
-      "place": "Brooklyn Botanic Garden, Prospect Heights",
-      "boro": "Brooklyn",
-      "day": "2026-12-05",
-      "until": "2027-01-03",
-      "url": "https://www.bbg.org/lightscape"
-    },
-    {
-      "cat": "city",
-      "title": "SKATE at Domino Park",
-      "body": "The waterfront rink under the Williamsburg Bridge is in its third season, open Nov 9 through Feb 21 with skyline views.",
-      "meta": "Domino Park · ticketed, rentals extra",
-      "place": "Domino Park, Williamsburg",
-      "boro": "Brooklyn",
-      "day": "2026-12-05",
-      "until": "2027-02-21",
-      "url": "https://dominopark.com/ice-skating"
-    },
-    {
-      "cat": "music",
-      "title": "Daily Bread at Brooklyn Steel",
-      "body": "Two nights at the East Williamsburg room, Friday Dec 4 and Saturday Dec 5. Check the listing for door times.",
-      "meta": "Tickets via AXS",
-      "place": "Brooklyn Steel, East Williamsburg",
-      "boro": "Brooklyn",
-      "day": "2026-12-05",
-      "until": "2026-12-05",
-      "url": "https://www.songkick.com/concerts/43320554-daily-bread-at-brooklyn-steel"
-    },
-    {
-      "cat": "film",
-      "title": "Grasshopper Film at 10, at Metrograph",
-      "body": "A retrospective of the distributor's standouts starts Dec 4, with a Leviathan Q&A with Lucien Castaing-Taylor on Dec 6. More Q&As to come.",
-      "meta": "Metrograph · tickets via Metrograph",
-      "place": "Metrograph, Lower East Side",
-      "boro": "Manhattan",
-      "day": "2026-12-05",
-      "until": "2026-12-10",
-      "url": "https://metrograph.com/events/"
-    },
-    {
-      "cat": "music",
-      "title": "Eloise at Warsaw",
-      "body": "A Wednesday night show at the Polish National Home on Driggs Ave in Greenpoint. Doors at 7 PM.",
-      "meta": "Warsaw · tickets via Songkick listing",
-      "place": "Warsaw, Greenpoint",
-      "boro": "Brooklyn",
-      "day": "2026-12-09",
-      "time24": "19:00",
-      "timeText": "7:00 PM",
-      "until": "2026-12-09",
-      "url": "https://songkick.com/concerts/43320695-eloise-at-warsaw"
     },
     {
       "cat": "holiday",
@@ -116,17 +37,96 @@
       "url": "https://secretnyc.co/nl/chanukah-on-ice-central-park-wollman-rink-2026-nl/"
     },
     {
+      "cat": "music",
+      "title": "Eloise at Warsaw",
+      "body": "A Wednesday night show at the Polish National Home on Driggs Ave in Greenpoint. Doors at 7 PM.",
+      "meta": "Warsaw · tickets via Songkick listing",
+      "place": "Warsaw, Greenpoint",
+      "boro": "Brooklyn",
+      "day": "2026-12-09",
+      "time24": "19:00",
+      "timeText": "7:00 PM",
+      "until": "2026-12-09",
+      "url": "https://songkick.com/concerts/43320695-eloise-at-warsaw"
+    },
+    {
+      "cat": "music",
+      "title": "They Are Gutting a Body of Water at Warsaw",
+      "body": "The Pittsburgh band plays the Polish National Home on Driggs Ave in Greenpoint. Check the listing for door time.",
+      "meta": "Warsaw · tickets via Songkick listing",
+      "place": "Warsaw, Greenpoint",
+      "boro": "Brooklyn",
+      "day": "2026-12-10",
+      "until": "2026-12-10",
+      "url": "https://www.songkick.com/concerts/43227827-they-are-gutting-a-body-of-water-at-warsaw"
+    },
+    {
+      "cat": "film",
+      "title": "Věra Chytilová x 4: Beyond the New Wave",
+      "body": "Four films by the Czech New Wave director, with Czech Center New York. Times set by Metrograph, booked per screening.",
+      "meta": "Metrograph · per-screening tickets",
+      "place": "Metrograph, Lower East Side",
+      "boro": "Manhattan",
+      "day": "2026-12-12",
+      "until": "2026-12-13",
+      "url": "https://metrograph.com/events/"
+    },
+    {
+      "cat": "film",
+      "title": "Grasshopper Film at 10, at Metrograph",
+      "body": "A retrospective of the distributor's standouts, with a Leviathan Q&A with Lucien Castaing-Taylor today, Dec 6.",
+      "meta": "Metrograph · tickets via Metrograph",
+      "place": "Metrograph, Lower East Side",
+      "boro": "Manhattan",
+      "day": "2026-12-06",
+      "until": "2026-12-10",
+      "url": "https://metrograph.com/events/"
+    },
+    {
+      "cat": "holiday",
+      "title": "Winter Lantern Festival, Queens County Farm",
+      "body": "Handmade lantern displays on the farm in Glen Oaks. Thu to Sun evenings to Dec 17, then daily to Jan 3, 5:30 to 10 PM.",
+      "meta": "Queens County Farm Museum · from $18",
+      "place": "Queens County Farm Museum, Glen Oaks",
+      "boro": "Queens",
+      "day": "2026-12-10",
+      "time24": "17:30",
+      "timeText": "5:30 PM",
+      "until": "2027-01-03",
+      "url": "https://secretnyc.co/winter-lantern-festival-queens-county-farm-museum/"
+    },
+    {
+      "cat": "holiday",
+      "title": "Lightscape at Brooklyn Botanic Garden",
+      "body": "A walk-through light show among the garden's trees and paths, open now through Jan 3. Book a timed ticket.",
+      "meta": "Brooklyn Botanic Garden · ticketed",
+      "place": "Brooklyn Botanic Garden, Prospect Heights",
+      "boro": "Brooklyn",
+      "day": "2026-12-06",
+      "until": "2027-01-03",
+      "url": "https://www.bbg.org/lightscape"
+    },
+    {
       "cat": "art",
-      "title": "Wang's World: Harvey Wang",
-      "body": "Photographs and films of 1970s-80s East Village and portraits of New York workers and artists. Open Thu-Sat afternoons.",
-      "meta": "Bronx Documentary Center Annex · free",
-      "place": "Bronx Documentary Center Annex, Mott Haven",
-      "boro": "the Bronx",
-      "day": "2026-12-05",
-      "time24": "13:00",
-      "timeText": "1:00 PM",
-      "until": "2027-01-09",
-      "url": "https://www.eventbrite.com/e/2001247633544"
+      "title": "The Photography Triennial: After Dark",
+      "body": "The Museum of the City of New York looks at the city's nightlife through contemporary photography. Opened Nov 20.",
+      "meta": "MCNY · admission",
+      "place": "Museum of the City of New York, East Harlem",
+      "boro": "Manhattan",
+      "day": "2026-12-06",
+      "until": "2027-04-25",
+      "url": "https://www.mcny.org/press-release-after-dark"
+    },
+    {
+      "cat": "city",
+      "title": "SKATE at Domino Park",
+      "body": "The waterfront rink under the Williamsburg Bridge is in its third season, open Nov 9 through Feb 21 with skyline views.",
+      "meta": "Domino Park · ticketed, rentals extra",
+      "place": "Domino Park, Williamsburg",
+      "boro": "Brooklyn",
+      "day": "2026-12-06",
+      "until": "2027-02-21",
+      "url": "https://dominopark.com/ice-skating"
     }
   ],
   "facts": [
@@ -138,12 +138,6 @@
   ],
   "countdowns": [
     {
-      "date": "2026-12-06",
-      "title": "Greenpointers Holiday Market",
-      "body": "Sunday, Dec 6, 1 to 7 PM at 67 West St: 65-plus makers, food and music.",
-      "url": "https://greenpointers.com/2026/11/25/less-scrolling-more-strolling-the-greenpointers-analog-holiday-market-is-coming-december-6/"
-    },
-    {
       "date": "2026-12-08",
       "title": "Chanukah on Ice",
       "body": "Menorah lighting at 7 PM at Wollman Rink in Central Park.",
@@ -154,6 +148,12 @@
       "title": "The Brooklyn Nutcracker opens",
       "body": "Brooklyn Ballet's first performance is Saturday, Dec 12 at 7 PM.",
       "url": "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Lantern Festival goes daily",
+      "body": "Queens County Farm's lantern show runs every night from Dec 18 to Jan 3.",
+      "url": "https://qns.com/2026/10/winter-lantern-festival-queens-2026/"
     }
   ],
   "sources": [
@@ -168,6 +168,7 @@
     "https://greenpointers.com/2026/12/02/stop-by-a-holiday-market-hear-live-music-and-more-whats-happening-greenpoint-12-3-9/",
     "https://greenpointers.com/greenpointers-markets/",
     "https://hyperallergic.com/hyperallergic-fall-2026-new-york-art-guide/",
+    "https://ma.to/event/vera-chytilova-x-4-12-dec-2026",
     "https://metrograph.com/events/",
     "https://nitehawkcinema.com/williamsburg/",
     "https://qns.com/2026/10/winter-lantern-festival-queens-2026/",
@@ -180,6 +181,7 @@
     "https://secretnyc.co/rockefeller-center-christmas-tree-2026-details/",
     "https://secretnyc.co/urbanspace-union-square-holiday-market-2026/",
     "https://secretnyc.co/what-to-do-this-weekend-nyc/",
+    "https://secretnyc.co/winter-lantern-festival-queens-county-farm-museum/",
     "https://songkick.com/concerts/43320695-eloise-at-warsaw",
     "https://songkick.com/concerts/43499904-lucy-dacus-at-music-hall-of-williamsburg",
     "https://storymaps.arcgis.com/stories/4d38389f05a94d5e8bb67ef7e5b03b32",
@@ -202,6 +204,7 @@
     "https://www.nybg.org/",
     "https://www.nycforfree.co/events/shop-small-greenpoint-fall-crawl",
     "https://www.nycforfree.co/events/the-100th-macys-thanksgiving-day-parade",
+    "https://www.songkick.com/concerts/43227827-they-are-gutting-a-body-of-water-at-warsaw",
     "https://www.songkick.com/concerts/43320554-daily-bread-at-brooklyn-steel",
     "https://www.ticketnews.com/2026/10/lcd-soundsystem-brooklyn-tickets-on-sale-at-brooklyn-steel/",
     "https://www.wikipedia.com/wiki/Greenpoint,_NY"
