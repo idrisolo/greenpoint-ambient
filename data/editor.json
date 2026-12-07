@@ -1,27 +1,24 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "headline": {
-    "title": "Greenpointers Holiday Market, today",
-    "body": "Today, 1 to 7 PM: 65-plus local makers, food, $5 drinks, workshops and live music on West Street in Greenpoint.",
-    "meta": "Greenpoint Loft, 67 West St, 5th Fl · listed as free",
-    "day": "2026-12-06",
-    "timeText": "1:00 PM",
-    "until": "2026-12-06",
-    "url": "https://greenpointers.com/2026/11/25/less-scrolling-more-strolling-the-greenpointers-analog-holiday-market-is-coming-december-6/"
+    "title": "Lightscape at Brooklyn Botanic Garden",
+    "body": "A walk-through light show among the garden's trees and paths, open nightly now through Jan 3. Book a timed ticket first.",
+    "meta": "Brooklyn Botanic Garden · ticketed",
+    "day": "2026-12-07",
+    "until": "2027-01-03",
+    "url": "https://www.bbg.org/lightscape"
   },
   "picks": [
     {
       "cat": "holiday",
-      "title": "Greenpointers Holiday Market",
-      "body": "The neighborhood blog's annual market: 65-plus local makers, food, $5 drinks, workshops and live music. Today only.",
-      "meta": "67 West St, 5th Fl · 1 to 7 PM",
-      "place": "Greenpoint Loft, Greenpoint",
+      "title": "Lightscape at Brooklyn Botanic Garden",
+      "body": "A walk-through light show among the garden's trees and paths, open now through Jan 3. Book a timed ticket.",
+      "meta": "Brooklyn Botanic Garden · ticketed",
+      "place": "Brooklyn Botanic Garden, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-06",
-      "until": "2026-12-06",
-      "url": "https://greenpointers.com/2026/11/25/less-scrolling-more-strolling-the-greenpointers-analog-holiday-market-is-coming-december-6/",
-      "time24": "13:00",
-      "timeText": "1:00 PM"
+      "day": "2026-12-07",
+      "until": "2027-01-03",
+      "url": "https://www.bbg.org/lightscape"
     },
     {
       "cat": "holiday",
@@ -72,41 +69,6 @@
       "url": "https://metrograph.com/events/"
     },
     {
-      "cat": "film",
-      "title": "Grasshopper Film at 10, at Metrograph",
-      "body": "A retrospective of the distributor's standouts, with a Leviathan Q&A with Lucien Castaing-Taylor today, Dec 6.",
-      "meta": "Metrograph · tickets via Metrograph",
-      "place": "Metrograph, Lower East Side",
-      "boro": "Manhattan",
-      "day": "2026-12-06",
-      "until": "2026-12-10",
-      "url": "https://metrograph.com/events/"
-    },
-    {
-      "cat": "holiday",
-      "title": "Winter Lantern Festival, Queens County Farm",
-      "body": "Handmade lantern displays on the farm in Glen Oaks. Thu to Sun evenings to Dec 17, then daily to Jan 3, 5:30 to 10 PM.",
-      "meta": "Queens County Farm Museum · from $18",
-      "place": "Queens County Farm Museum, Glen Oaks",
-      "boro": "Queens",
-      "day": "2026-12-10",
-      "time24": "17:30",
-      "timeText": "5:30 PM",
-      "until": "2027-01-03",
-      "url": "https://secretnyc.co/winter-lantern-festival-queens-county-farm-museum/"
-    },
-    {
-      "cat": "holiday",
-      "title": "Lightscape at Brooklyn Botanic Garden",
-      "body": "A walk-through light show among the garden's trees and paths, open now through Jan 3. Book a timed ticket.",
-      "meta": "Brooklyn Botanic Garden · ticketed",
-      "place": "Brooklyn Botanic Garden, Prospect Heights",
-      "boro": "Brooklyn",
-      "day": "2026-12-06",
-      "until": "2027-01-03",
-      "url": "https://www.bbg.org/lightscape"
-    },
-    {
       "cat": "art",
       "title": "The Photography Triennial: After Dark",
       "body": "The Museum of the City of New York looks at the city's nightlife through contemporary photography. Opened Nov 20.",
@@ -118,6 +80,19 @@
       "url": "https://www.mcny.org/press-release-after-dark"
     },
     {
+      "cat": "holiday",
+      "title": "Winter Lantern Festival, Queens County Farm",
+      "body": "Handmade lantern displays on the farm in Glen Oaks. Thu to Sun evenings to Dec 17, then daily to Jan 3, 5:30 to 10 PM.",
+      "meta": "Queens County Farm Museum · from $18",
+      "place": "Queens County Farm Museum, Glen Oaks",
+      "boro": "Queens",
+      "day": "2026-12-07",
+      "time24": "17:30",
+      "timeText": "5:30 PM",
+      "until": "2027-01-03",
+      "url": "https://secretnyc.co/winter-lantern-festival-queens-county-farm-museum/"
+    },
+    {
       "cat": "city",
       "title": "SKATE at Domino Park",
       "body": "The waterfront rink under the Williamsburg Bridge is in its third season, open Nov 9 through Feb 21 with skyline views.",
@@ -127,6 +102,28 @@
       "day": "2026-12-06",
       "until": "2027-02-21",
       "url": "https://dominopark.com/ice-skating"
+    },
+    {
+      "cat": "food",
+      "title": "Brooklyn Flea Holiday Market, DUMBO",
+      "body": "Vintage, archival clothing and antiques under the archway and in indoor winter spaces. Runs to Dec 20.",
+      "meta": "DUMBO · free entry listed",
+      "place": "Brooklyn Flea, DUMBO",
+      "boro": "Brooklyn",
+      "day": "2026-12-07",
+      "until": "2026-12-20",
+      "url": "https://secretnyc.co/nyc-holiday-markets-2026-christmas-markets-schedule/"
+    },
+    {
+      "cat": "holiday",
+      "title": "Red Hook Holiday Market",
+      "body": "A Brooklyn Pop-Up market of local makers in the Red Hook studios. One weekend only.",
+      "meta": "Hook Studios, Dikeman St",
+      "place": "Hook Studios, Red Hook",
+      "boro": "Brooklyn",
+      "day": "2026-12-12",
+      "until": "2026-12-13",
+      "url": "https://www.thecraftmap.com/fair/brooklyn-pop-up-x-red-hook-holiday-market-sat-1212-sun-1213-brooklyn-ny"
     }
   ],
   "facts": [
@@ -178,6 +175,7 @@
     "https://secretnyc.co/best-things-to-do-nyc-december-2026/",
     "https://secretnyc.co/brooklyn-music-hall-of-williamsburg-closing-after-2026/",
     "https://secretnyc.co/bryant-park-winter-village-opening-tree-lighting-2026/",
+    "https://secretnyc.co/nyc-holiday-markets-2026-christmas-markets-schedule/",
     "https://secretnyc.co/rockefeller-center-christmas-tree-2026-details/",
     "https://secretnyc.co/urbanspace-union-square-holiday-market-2026/",
     "https://secretnyc.co/what-to-do-this-weekend-nyc/",
@@ -206,6 +204,7 @@
     "https://www.nycforfree.co/events/the-100th-macys-thanksgiving-day-parade",
     "https://www.songkick.com/concerts/43227827-they-are-gutting-a-body-of-water-at-warsaw",
     "https://www.songkick.com/concerts/43320554-daily-bread-at-brooklyn-steel",
+    "https://www.thecraftmap.com/fair/brooklyn-pop-up-x-red-hook-holiday-market-sat-1212-sun-1213-brooklyn-ny",
     "https://www.ticketnews.com/2026/10/lcd-soundsystem-brooklyn-tickets-on-sale-at-brooklyn-steel/",
     "https://www.wikipedia.com/wiki/Greenpoint,_NY"
   ]
