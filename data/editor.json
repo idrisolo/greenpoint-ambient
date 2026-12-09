@@ -1,13 +1,12 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "headline": {
-    "title": "Eloise at Warsaw, Greenpoint",
-    "body": "Walk to the Polish National Home on Driggs Ave tomorrow night for a Wednesday show. Doors at 7 PM.",
-    "meta": "Warsaw · tickets via Songkick",
+    "title": "Last days: Curran Hatleberg's River's Dream",
+    "body": "All 65 pigment prints from a decade on the American South hang together at Higher Pictures. It closes Saturday, so go this week.",
+    "meta": "Higher Pictures · gallery visit",
     "day": "2026-12-09",
-    "timeText": "7:00 PM",
-    "until": "2026-12-09",
-    "url": "https://songkick.com/concerts/43320695-eloise-at-warsaw"
+    "until": "2026-12-12",
+    "url": "https://higherpictures.com/press/curran-hatleberg-2/"
   },
   "picks": [
     {
@@ -92,6 +91,19 @@
       "url": "https://songkick.com/concerts/43320695-eloise-at-warsaw"
     },
     {
+      "cat": "music",
+      "title": "They Are Gutting a Body of Water",
+      "body": "Thursday night at the Polish National Home on Driggs Ave in Greenpoint. Doors at 7 PM.",
+      "meta": "Warsaw · tickets via Songkick",
+      "place": "Warsaw, Greenpoint",
+      "boro": "Brooklyn",
+      "day": "2026-12-10",
+      "time24": "19:00",
+      "timeText": "7:00 PM",
+      "until": "2026-12-10",
+      "url": "https://www.songkick.com/concerts/43227827-they-are-gutting-a-body-of-water-at-warsaw"
+    },
+    {
       "cat": "holiday",
       "title": "Artists & Makers Holiday Market",
       "body": "About 20 local artists sell their work on a Sunday afternoon at Radio Star on Greenpoint Ave. Check the listing for hours.",
@@ -101,17 +113,6 @@
       "day": "2026-12-13",
       "until": "2026-12-13",
       "url": "https://www.thecraftmap.com/fair/artists-makers-holiday-market-at-radio-star-greenpoint-brooklyn-brooklyn-ny"
-    },
-    {
-      "cat": "art",
-      "title": "Curran Hatleberg: River's Dream, 2010-2020",
-      "body": "All 65 pigment prints from a decade photographing the American South hang together for the first time. Last days.",
-      "meta": "Higher Pictures · gallery visit",
-      "place": "Higher Pictures, Brooklyn",
-      "boro": "Brooklyn",
-      "day": "2026-12-09",
-      "until": "2026-12-12",
-      "url": "https://higherpictures.com/press/curran-hatleberg-2/"
     },
     {
       "cat": "music",
@@ -130,6 +131,11 @@
       "c": "Greenpoint history",
       "t": "By 1870 Newtown Creek's banks held more than 50 petroleum processing plants, many later folded into the Standard Oil Trust, decades before the spill was found.",
       "src": "https://en.wikipedia.org/wiki/Greenpoint_oil_spill"
+    },
+    {
+      "c": "Williamsburg music",
+      "t": "The Music Hall of Williamsburg will close at the end of 2026 when its lease ends, though its promoters say they will keep hosting shows through the year.",
+      "src": "https://www.jambase.com/article/music-hall-williamsburg-brooklyn-close-2026"
     }
   ],
   "countdowns": [
@@ -144,6 +150,12 @@
       "title": "Lantern Festival goes daily",
       "body": "Queens County Farm's lantern show runs every night from Dec 18 to Jan 3.",
       "url": "https://qns.com/2026/10/winter-lantern-festival-queens-2026/"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Werwulf opens at Nitehawk",
+      "body": "Robert Eggers' new film opens Dec 25 at Nitehawk Williamsburg, with midnight weekend shows.",
+      "url": "https://nitehawkcinema.com/williamsburg/movies/werwulf/"
     }
   ],
   "sources": [
@@ -163,6 +175,7 @@
     "https://ma.to/event/vera-chytilova-x-4-12-dec-2026",
     "https://metrograph.com/events/",
     "https://nitehawkcinema.com/williamsburg/",
+    "https://nitehawkcinema.com/williamsburg/movies/werwulf/",
     "https://qns.com/2026/10/winter-lantern-festival-queens-2026/",
     "https://queensmuseum.org/",
     "https://secretnyc.co/?p=416029",
@@ -193,6 +206,7 @@
     "https://www.eventbrite.com/e/1989843845507",
     "https://www.eventbrite.com/e/2001247633544",
     "https://www.hebcal.com/holidays/chanukah-2026",
+    "https://www.jambase.com/article/music-hall-williamsburg-brooklyn-close-2026",
     "https://www.mcny.org/press-release-after-dark",
     "https://www.monitor.noaa.gov/150th/construction.html",
     "https://www.nybg.org/",
