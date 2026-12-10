@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "headline": {
     "title": "Last days: Curran Hatleberg's River's Dream",
     "body": "All 65 pigment prints from a decade on the American South hang together at Higher Pictures. It closes Saturday, so go this week.",
     "meta": "Higher Pictures · gallery visit",
-    "day": "2026-12-09",
+    "day": "2026-12-10",
     "until": "2026-12-12",
     "url": "https://higherpictures.com/press/curran-hatleberg-2/"
   },
@@ -79,19 +79,6 @@
     },
     {
       "cat": "music",
-      "title": "Eloise at Warsaw",
-      "body": "A Wednesday night show at the Polish National Home on Driggs Ave in Greenpoint. Doors at 7 PM.",
-      "meta": "Warsaw · tickets via Songkick listing",
-      "place": "Warsaw, Greenpoint",
-      "boro": "Brooklyn",
-      "day": "2026-12-09",
-      "time24": "19:00",
-      "timeText": "7:00 PM",
-      "until": "2026-12-09",
-      "url": "https://songkick.com/concerts/43320695-eloise-at-warsaw"
-    },
-    {
-      "cat": "music",
       "title": "They Are Gutting a Body of Water",
       "body": "Thursday night at the Polish National Home on Driggs Ave in Greenpoint. Doors at 7 PM.",
       "meta": "Warsaw · tickets via Songkick",
@@ -124,18 +111,29 @@
       "day": "2026-12-18",
       "until": "2026-12-19",
       "url": "https://www.eventbrite.com/e/1989843845507"
+    },
+    {
+      "cat": "food",
+      "title": "Brooklyn Pop-Up x Red Hook Holiday Market",
+      "body": "A weekend holiday market with local makers, food and music at Hook Studios on Dikeman Street. Check the listing for hours.",
+      "meta": "Red Hook · see listing",
+      "place": "Dikeman Hook Studio, Red Hook",
+      "boro": "Brooklyn",
+      "day": "2026-12-12",
+      "until": "2026-12-13",
+      "url": "https://www.thecraftmap.com/fair/brooklyn-pop-up-x-red-hook-holiday-market-sat-1212-sun-1213-brooklyn-ny"
     }
   ],
   "facts": [
     {
-      "c": "Greenpoint history",
-      "t": "By 1870 Newtown Creek's banks held more than 50 petroleum processing plants, many later folded into the Standard Oil Trust, decades before the spill was found.",
-      "src": "https://en.wikipedia.org/wiki/Greenpoint_oil_spill"
+      "c": "NYC transit",
+      "t": "The MTA's Holiday Nostalgia Train runs preserved 1930s subway cars on five Sundays this season, with the last runs on Dec 13, 20 and 27. Rides cost a regular fare.",
+      "src": "https://www.6sqft.com/holiday-season-ride-a-vintage-1930s-subway-around-nyc-2026/"
     },
     {
-      "c": "Williamsburg music",
-      "t": "The Music Hall of Williamsburg will close at the end of 2026 when its lease ends, though its promoters say they will keep hosting shows through the year.",
-      "src": "https://www.jambase.com/article/music-hall-williamsburg-brooklyn-close-2026"
+      "c": "Williamsburg food",
+      "t": "Brooklyn Brewery closed its Williamsburg home at 79 North 11th Street after 30 years on Aug 29, and is moving to a new space on Wythe Avenue nearly four times the size.",
+      "src": "https://www.timeout.com/newyork/news/new-yorks-most-iconic-brewery-is-shuttering-its-doors-after-30-years-this-monthbut-its-not-goodbye-forever-081426"
     }
   ],
   "countdowns": [
@@ -197,6 +195,7 @@
     "https://vendorsmap.com/events/4525",
     "https://wikipedia.com/wiki/J.J._Byrne_Bridge",
     "https://www.6sqft.com/bryant-parks-winter-village-opens-for-the-2026-holiday-season/",
+    "https://www.6sqft.com/holiday-season-ride-a-vintage-1930s-subway-around-nyc-2026/",
     "https://www.amny.com/news/skate-at-domino-park-returns-to-williamsburg-for-third-season/",
     "https://www.bbg.org/lightscape",
     "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker",
@@ -217,6 +216,7 @@
     "https://www.thecraftmap.com/fair/artists-makers-holiday-market-at-radio-star-greenpoint-brooklyn-brooklyn-ny",
     "https://www.thecraftmap.com/fair/brooklyn-pop-up-x-red-hook-holiday-market-sat-1212-sun-1213-brooklyn-ny",
     "https://www.ticketnews.com/2026/10/lcd-soundsystem-brooklyn-tickets-on-sale-at-brooklyn-steel/",
+    "https://www.timeout.com/newyork/news/new-yorks-most-iconic-brewery-is-shuttering-its-doors-after-30-years-this-monthbut-its-not-goodbye-forever-081426",
     "https://www.wikipedia.com/wiki/Greenpoint,_NY"
   ]
 }
