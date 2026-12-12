@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "headline": {
-    "title": "The Brooklyn Nutcracker opens tomorrow night",
+    "title": "The Brooklyn Nutcracker opens tonight",
     "body": "Brooklyn Ballet's reimagined Nutcracker opens Saturday at 7 PM at City Tech, with more shows Dec 13, 19 and 20. Tickets are on sale.",
     "meta": "The Theater at City Tech, Downtown Brooklyn · ticketed",
     "day": "2026-12-12",
@@ -10,17 +10,6 @@
     "url": "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker"
   },
   "picks": [
-    {
-      "cat": "art",
-      "title": "Last days: Curran Hatleberg's River's Dream",
-      "body": "All 65 pigment prints from a decade on the American South hang together at Higher Pictures. It closes Saturday, so go this week.",
-      "meta": "Higher Pictures · gallery visit",
-      "place": "Higher Pictures, Manhattan",
-      "boro": "Manhattan",
-      "day": "2026-12-11",
-      "until": "2026-12-12",
-      "url": "https://higherpictures.com/press/curran-hatleberg-2/"
-    },
     {
       "cat": "holiday",
       "title": "Lightscape at Brooklyn Botanic Garden",
@@ -110,18 +99,42 @@
       "day": "2026-12-12",
       "until": "2026-12-13",
       "url": "https://www.thecraftmap.com/fair/brooklyn-pop-up-x-red-hook-holiday-market-sat-1212-sun-1213-brooklyn-ny"
+    },
+    {
+      "cat": "film",
+      "title": "Visconti's L'Innocente, new 4K restoration",
+      "body": "Luchino Visconti's final film returns for its 50th anniversary in a new restoration, with a one-week run at Film Forum.",
+      "meta": "Film Forum · ticketed",
+      "place": "Film Forum, West Village",
+      "boro": "Manhattan",
+      "day": "2026-12-12",
+      "until": "2026-12-17",
+      "url": "https://filmforum.org/film/luchino-viscontis-linnocente"
+    },
+    {
+      "cat": "music",
+      "title": "LYNY at Brooklyn Steel",
+      "body": "A late Friday night show at the 1,800-capacity East Williamsburg room, with doors at 10 PM.",
+      "meta": "Brooklyn Steel · from $37 before fees",
+      "place": "Brooklyn Steel, East Williamsburg",
+      "boro": "Brooklyn",
+      "day": "2026-12-18",
+      "time24": "22:00",
+      "timeText": "10:00 PM",
+      "until": "2026-12-18",
+      "url": "https://www.songkick.com/es/concerts/43429534-lyny-at-brooklyn-steel"
     }
   ],
   "facts": [
     {
-      "c": "NYC transit",
-      "t": "The MTA's Holiday Nostalgia Train runs preserved 1930s subway cars on five Sundays this season, with the last runs on Dec 13, 20 and 27. Rides cost a regular fare.",
-      "src": "https://www.6sqft.com/holiday-season-ride-a-vintage-1930s-subway-around-nyc-2026/"
+      "c": "NYC history",
+      "t": "New Year's Eve in Times Square dates to 1904, when the owners of One Times Square began holding rooftop celebrations to greet the new year.",
+      "src": "https://www.timessquarenyc.org/nye/nye-live"
     },
     {
-      "c": "Williamsburg food",
-      "t": "Brooklyn Brewery closed its Williamsburg home at 79 North 11th Street after 30 years on Aug 29, and is moving to a new space on Wythe Avenue nearly four times the size.",
-      "src": "https://www.timeout.com/newyork/news/new-yorks-most-iconic-brewery-is-shuttering-its-doors-after-30-years-this-monthbut-its-not-goodbye-forever-081426"
+      "c": "Greenpoint history",
+      "t": "Greenpoint's Continental Iron Works, which built the ironclad Monitor, also built the iron-hulled double-ended gunboat Muscoota for the Union Navy.",
+      "src": "https://en.wikipedia.org/wiki/Continental_Iron_Works"
     }
   ],
   "countdowns": [
@@ -152,6 +165,7 @@
     "https://en.wikipedia.org/wiki/Continental_Iron_Works",
     "https://en.wikipedia.org/wiki/Greenpoint_oil_spill",
     "https://filmforum.org/",
+    "https://filmforum.org/film/luchino-viscontis-linnocente",
     "https://greenpointers.com/2025/12/19/greenpoint-this-week-zohran-visits-the-library-music-hall-of-williamsburg-closing-and-more",
     "https://greenpointers.com/2026/11/25/less-scrolling-more-strolling-the-greenpointers-analog-holiday-market-is-coming-december-6/",
     "https://greenpointers.com/2026/12/02/stop-by-a-holiday-market-hear-live-music-and-more-whats-happening-greenpoint-12-3-9/",
@@ -201,10 +215,12 @@
     "https://www.nycforfree.co/events/the-100th-macys-thanksgiving-day-parade",
     "https://www.songkick.com/concerts/43227827-they-are-gutting-a-body-of-water-at-warsaw",
     "https://www.songkick.com/concerts/43320554-daily-bread-at-brooklyn-steel",
+    "https://www.songkick.com/es/concerts/43429534-lyny-at-brooklyn-steel",
     "https://www.thecraftmap.com/fair/artists-makers-holiday-market-at-radio-star-greenpoint-brooklyn-brooklyn-ny",
     "https://www.thecraftmap.com/fair/brooklyn-pop-up-x-red-hook-holiday-market-sat-1212-sun-1213-brooklyn-ny",
     "https://www.ticketnews.com/2026/10/lcd-soundsystem-brooklyn-tickets-on-sale-at-brooklyn-steel/",
     "https://www.timeout.com/newyork/news/new-yorks-most-iconic-brewery-is-shuttering-its-doors-after-30-years-this-monthbut-its-not-goodbye-forever-081426",
+    "https://www.timessquarenyc.org/nye/nye-live",
     "https://www.wikipedia.com/wiki/Greenpoint,_NY"
   ]
 }
