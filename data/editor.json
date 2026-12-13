@@ -1,11 +1,10 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "headline": {
-    "title": "The Brooklyn Nutcracker opens tonight",
-    "body": "Brooklyn Ballet's reimagined Nutcracker opens Saturday at 7 PM at City Tech, with more shows Dec 13, 19 and 20. Tickets are on sale.",
+    "title": "The Brooklyn Nutcracker plays today",
+    "body": "Brooklyn Ballet's reimagined Nutcracker has a Dec 13 show at City Tech, then Dec 19 and 20. Check the page for times and tickets.",
     "meta": "The Theater at City Tech, Downtown Brooklyn · ticketed",
-    "day": "2026-12-12",
-    "timeText": "7:00 PM",
+    "day": "2026-12-13",
     "until": "2026-12-20",
     "url": "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker"
   },
@@ -17,7 +16,7 @@
       "meta": "Brooklyn Botanic Garden · ticketed",
       "place": "Brooklyn Botanic Garden, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-07",
+      "day": "2026-12-13",
       "until": "2027-01-03",
       "url": "https://www.bbg.org/lightscape"
     },
@@ -28,7 +27,7 @@
       "meta": "Metrograph · per-screening tickets",
       "place": "Metrograph, Lower East Side",
       "boro": "Manhattan",
-      "day": "2026-12-12",
+      "day": "2026-12-13",
       "until": "2026-12-13",
       "url": "https://metrograph.com/events/"
     },
@@ -39,7 +38,7 @@
       "meta": "MCNY · admission",
       "place": "Museum of the City of New York, East Harlem",
       "boro": "Manhattan",
-      "day": "2026-12-06",
+      "day": "2026-12-13",
       "until": "2027-04-25",
       "url": "https://www.mcny.org/press-release-after-dark"
     },
@@ -50,7 +49,7 @@
       "meta": "Queens County Farm Museum · from $18",
       "place": "Queens County Farm Museum, Glen Oaks",
       "boro": "Queens",
-      "day": "2026-12-07",
+      "day": "2026-12-13",
       "time24": "17:30",
       "timeText": "5:30 PM",
       "until": "2027-01-03",
@@ -63,7 +62,7 @@
       "meta": "Domino Park · ticketed, rentals extra",
       "place": "Domino Park, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-06",
+      "day": "2026-12-13",
       "until": "2027-02-21",
       "url": "https://dominopark.com/ice-skating"
     },
@@ -96,7 +95,7 @@
       "meta": "Red Hook · see listing",
       "place": "Dikeman Hook Studio, Red Hook",
       "boro": "Brooklyn",
-      "day": "2026-12-12",
+      "day": "2026-12-13",
       "until": "2026-12-13",
       "url": "https://www.thecraftmap.com/fair/brooklyn-pop-up-x-red-hook-holiday-market-sat-1212-sun-1213-brooklyn-ny"
     },
@@ -107,7 +106,7 @@
       "meta": "Film Forum · ticketed",
       "place": "Film Forum, West Village",
       "boro": "Manhattan",
-      "day": "2026-12-12",
+      "day": "2026-12-13",
       "until": "2026-12-17",
       "url": "https://filmforum.org/film/luchino-viscontis-linnocente"
     },
@@ -123,6 +122,17 @@
       "timeText": "10:00 PM",
       "until": "2026-12-18",
       "url": "https://www.songkick.com/es/concerts/43429534-lyny-at-brooklyn-steel"
+    },
+    {
+      "cat": "film",
+      "title": "101 Dalmatians on 35mm, brunch screening",
+      "body": "Nitehawk's 30th-anniversary 35mm brunch screening, part of its Holiday Show Spectacular. Love Actually also plays this weekend.",
+      "meta": "Nitehawk Williamsburg · ticketed, check times",
+      "place": "Nitehawk Cinema, Williamsburg",
+      "boro": "Brooklyn",
+      "day": "2026-12-13",
+      "until": "2026-12-13",
+      "url": "https://nitehawkcinema.com/williamsburg/film-series/holiday-spectacular"
     }
   ],
   "facts": [
@@ -175,6 +185,7 @@
     "https://ma.to/event/vera-chytilova-x-4-12-dec-2026",
     "https://metrograph.com/events/",
     "https://nitehawkcinema.com/williamsburg/",
+    "https://nitehawkcinema.com/williamsburg/film-series/holiday-spectacular",
     "https://nitehawkcinema.com/williamsburg/movies/werwulf/",
     "https://qns.com/2026/10/winter-lantern-festival-queens-2026/",
     "https://queensmuseum.org/",
@@ -205,6 +216,7 @@
     "https://www.digitalcameraworld.com/photography/galleries-and-exhibitions/he-photographed-a-ramone-in-queens-and-blues-legends-on-a-floral-sofa-but-this-new-york-photographers-real-passion-is-everyday-people",
     "https://www.e-flux.com/criticism/6782494/laia-abril-s-on-rape-and-institutional-failure",
     "https://www.eventbrite.com/e/1989843845507",
+    "https://www.eventbrite.com/e/1989844734165",
     "https://www.eventbrite.com/e/2001247633544",
     "https://www.hebcal.com/holidays/chanukah-2026",
     "https://www.jambase.com/article/music-hall-williamsburg-brooklyn-close-2026",
