@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "headline": {
     "title": "Brooklyn Nutcracker, this Saturday at 3",
-    "body": "Brooklyn Ballet's reimagined Nutcracker plays City Tech on Dec 19 and 20 at 3 PM. A good family outing before the holiday rush.",
+    "body": "Brooklyn Ballet's reimagined Nutcracker plays City Tech Dec 19 and 20 at 3 PM. A good family outing before the holiday rush.",
     "meta": "The Theater at City Tech, Downtown Brooklyn · ticketed",
     "day": "2026-12-19",
     "timeText": "3:00 PM",
@@ -103,38 +103,42 @@
       "url": "https://www.nyctourism.com/events/new-york-botanical-garden-holiday-train-show1"
     },
     {
-      "cat": "art",
-      "title": "William Klein: Vintage + Fashion",
-      "body": "Nearly 50 prints from 1954 to the mid-1960s for Klein's centennial, with vintage prints shown in the US for the first time.",
-      "meta": "Howard Greenberg Gallery · check hours",
-      "place": "Howard Greenberg Gallery, Manhattan",
-      "boro": "Manhattan",
-      "day": "2026-12-14",
-      "until": "2027-01-27",
-      "url": "https://www.artrabbit.com/events/william-klein-vintage-fashion"
+      "cat": "music",
+      "title": "Manchester Forever: Smiths and Oasis tributes",
+      "body": "A Friday night of Smiths and Oasis covers at the Wythe Avenue bowling-and-music hall, with The Smiths Tribute NYC on the bill.",
+      "meta": "Brooklyn Bowl · 18+, ticketed",
+      "place": "Brooklyn Bowl, Williamsburg",
+      "boro": "Brooklyn",
+      "day": "2026-12-18",
+      "time24": "20:00",
+      "timeText": "8:00 PM",
+      "until": "2026-12-18",
+      "url": "https://www.brooklynbowl.com/brooklyn/events/detail/manchester-forever-the-smiths-oasis-tributes-k7vgf_onkwdol"
     },
     {
       "cat": "food",
-      "title": "Union Square Holiday Market",
-      "body": "A big food-vendor lineup alongside the gift stalls, open daily through Christmas Eve.",
-      "meta": "Union Square · free entry",
-      "place": "Union Square, Manhattan",
-      "boro": "Manhattan",
-      "day": "2026-12-14",
-      "until": "2026-12-24",
-      "url": "https://urbanspacemarkets.com/pages/union-square"
+      "title": "Brooklyn Pop-Up Holiday Market at Bush Terminal",
+      "body": "Local makers fill the Sunset Park waterfront complex for a weekend of gift shopping, 11 AM to 6 PM both days.",
+      "meta": "MADE Bush Terminal, 111 Longshore · check site for entry",
+      "place": "MADE Bush Terminal, Sunset Park",
+      "boro": "Brooklyn",
+      "day": "2026-12-19",
+      "time24": "11:00",
+      "timeText": "11:00 AM",
+      "until": "2026-12-20",
+      "url": "https://www.thecraftmap.com/fair/brooklyn-pop-up-x-made-bush-terminal-holiday-market-sat-1219-sun-1220-brooklyn-ny"
     }
   ],
   "facts": [
     {
       "c": "Greenpoint history",
-      "t": "In 1866 the largest wooden ship built up to that time, the Great Republic, was built along Newtown Creek in Greenpoint.",
-      "src": "https://www.wikipedia.com/wiki/Greenpoint,_NY"
+      "t": "The USS Monitor's hull was built at Greenpoint's Continental Iron Works and launched Jan 30, 1862, in roughly 100 days from the start of construction.",
+      "src": "https://www.monitor.noaa.gov/150th/construction.html"
     },
     {
-      "c": "Greenpoint history",
-      "t": "The Pulaski Bridge replaced an older Newtown Creek swing bridge between Greenpoint's Manhattan Avenue and Vernon Avenue in Long Island City in 1954.",
-      "src": "https://www.wikipedia.com/wiki/Greenpoint,_NY"
+      "c": "Music",
+      "t": "The Music Hall of Williamsburg, a Bedford Avenue concert room, will close after 2026 because its owner is not renewing the lease.",
+      "src": "https://greenpointers.com/2025/12/19/greenpoint-this-week-zohran-visits-the-library-music-hall-of-williamsburg-closing-and-more"
     }
   ],
   "countdowns": [
@@ -160,6 +164,7 @@
   "sources": [
     "https://anthologyfilmarchives.org/",
     "https://brooklynmuseum.org/exhibitions/iris-van-herpen",
+    "https://brownstoner.com/brooklyn-life/brooklyn-holiday-markets-2026/",
     "https://bryantpark.org/amenities/bank-of-america-winter-village-at-bryant-park",
     "https://dominopark.com/ice-skating",
     "https://en.wikipedia.org/wiki/Continental_Iron_Works",
@@ -203,6 +208,7 @@
     "https://www.artrabbit.com/events/william-klein-vintage-fashion",
     "https://www.bbg.org/lightscape",
     "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker",
+    "https://www.brooklynbowl.com/brooklyn/events/detail/manchester-forever-the-smiths-oasis-tributes-k7vgf_onkwdol",
     "https://www.brooklynflea.com/Locations",
     "https://www.digitalcameraworld.com/photography/galleries-and-exhibitions/he-photographed-a-ramone-in-queens-and-blues-legends-on-a-floral-sofa-but-this-new-york-photographers-real-passion-is-everyday-people",
     "https://www.e-flux.com/criticism/6782494/laia-abril-s-on-rape-and-institutional-failure",
@@ -221,6 +227,7 @@
     "https://www.songkick.com/concerts/43320554-daily-bread-at-brooklyn-steel",
     "https://www.songkick.com/es/concerts/43429534-lyny-at-brooklyn-steel",
     "https://www.thecraftmap.com/fair/artists-makers-holiday-market-at-radio-star-greenpoint-brooklyn-brooklyn-ny",
+    "https://www.thecraftmap.com/fair/brooklyn-pop-up-x-made-bush-terminal-holiday-market-sat-1219-sun-1220-brooklyn-ny",
     "https://www.thecraftmap.com/fair/brooklyn-pop-up-x-red-hook-holiday-market-sat-1212-sun-1213-brooklyn-ny",
     "https://www.ticketnews.com/2026/10/lcd-soundsystem-brooklyn-tickets-on-sale-at-brooklyn-steel/",
     "https://www.timeout.com/newyork/news/new-yorks-most-iconic-brewery-is-shuttering-its-doors-after-30-years-this-monthbut-its-not-goodbye-forever-081426",
