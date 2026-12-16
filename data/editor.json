@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "headline": {
     "title": "Brooklyn Nutcracker, this Saturday at 3",
     "body": "Brooklyn Ballet's reimagined Nutcracker plays City Tech Dec 19 and 20 at 3 PM. A good family outing before the holiday rush.",
@@ -92,17 +92,6 @@
       "url": "https://www.songkick.com/es/concerts/43429534-lyny-at-brooklyn-steel"
     },
     {
-      "cat": "holiday",
-      "title": "Holiday Train Show at NYBG",
-      "body": "Model trains zip past miniature NYC landmarks built from plant parts in the Bronx conservatory. Runs through Jan 10.",
-      "meta": "New York Botanical Garden · timed tickets",
-      "place": "New York Botanical Garden, Bedford Park",
-      "boro": "the Bronx",
-      "day": "2026-12-14",
-      "until": "2027-01-10",
-      "url": "https://www.nyctourism.com/events/new-york-botanical-garden-holiday-train-show1"
-    },
-    {
       "cat": "music",
       "title": "Manchester Forever: Smiths and Oasis tributes",
       "body": "A Friday night of Smiths and Oasis covers at the Wythe Avenue bowling-and-music hall, with The Smiths Tribute NYC on the bill.",
@@ -116,17 +105,26 @@
       "url": "https://www.brooklynbowl.com/brooklyn/events/detail/manchester-forever-the-smiths-oasis-tributes-k7vgf_onkwdol"
     },
     {
+      "cat": "film",
+      "title": "The Holidays at Metrograph",
+      "body": "A curated run of could-be Christmas movies on the Lower East Side, with Eyes Wide Shut, Fanny and Alexander, Carol and Batman Returns on the list.",
+      "meta": "Metrograph · ticketed",
+      "place": "Metrograph, Lower East Side",
+      "boro": "Manhattan",
+      "day": "2026-12-18",
+      "until": "2027-01-03",
+      "url": "https://metrograph.com/"
+    },
+    {
       "cat": "food",
-      "title": "Brooklyn Pop-Up Holiday Market at Bush Terminal",
-      "body": "Local makers fill the Sunset Park waterfront complex for a weekend of gift shopping, 11 AM to 6 PM both days.",
-      "meta": "MADE Bush Terminal, 111 Longshore · check site for entry",
-      "place": "MADE Bush Terminal, Sunset Park",
+      "title": "Brooklyn Flea under the Dumbo Archway",
+      "body": "The weekend flea runs under the Manhattan Bridge archway through Dec 20, a handy stop for vintage finds and holiday gifts.",
+      "meta": "Dumbo · check site for hours",
+      "place": "Dumbo Archway, Dumbo",
       "boro": "Brooklyn",
       "day": "2026-12-19",
-      "time24": "11:00",
-      "timeText": "11:00 AM",
       "until": "2026-12-20",
-      "url": "https://www.thecraftmap.com/fair/brooklyn-pop-up-x-made-bush-terminal-holiday-market-sat-1219-sun-1220-brooklyn-ny"
+      "url": "https://www.brooklynflea.com/Locations"
     }
   ],
   "facts": [
@@ -162,6 +160,7 @@
     }
   ],
   "sources": [
+    "https://airmail.news/arts-intel/events/the-holidays-at-metrograph",
     "https://anthologyfilmarchives.org/",
     "https://brooklynmuseum.org/exhibitions/iris-van-herpen",
     "https://brownstoner.com/brooklyn-life/brooklyn-holiday-markets-2026/",
@@ -204,6 +203,7 @@
     "https://wikipedia.com/wiki/J.J._Byrne_Bridge",
     "https://www.6sqft.com/bryant-parks-winter-village-opens-for-the-2026-holiday-season/",
     "https://www.6sqft.com/holiday-season-ride-a-vintage-1930s-subway-around-nyc-2026/",
+    "https://www.6sqft.com/nyc-best-holiday-markets-2026/",
     "https://www.amny.com/news/skate-at-domino-park-returns-to-williamsburg-for-third-season/",
     "https://www.artrabbit.com/events/william-klein-vintage-fashion",
     "https://www.bbg.org/lightscape",
