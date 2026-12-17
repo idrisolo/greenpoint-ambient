@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "headline": {
-    "title": "Brooklyn Nutcracker, this Saturday at 3",
-    "body": "Brooklyn Ballet's reimagined Nutcracker plays City Tech Dec 19 and 20 at 3 PM. A good family outing before the holiday rush.",
-    "meta": "The Theater at City Tech, Downtown Brooklyn · ticketed",
-    "day": "2026-12-19",
-    "timeText": "3:00 PM",
-    "until": "2026-12-20",
-    "url": "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker"
+    "title": "Ride a 1930s subway car this Sunday",
+    "body": "The Holiday Nostalgia Train runs vintage cars from 2 Av–Houston St and 96 St–2 Av, 10 AM to 5 PM. Free with a regular fare.",
+    "meta": "F at 2 Av and Q at 96 St · subway fare",
+    "day": "2026-12-20",
+    "timeText": "10:00 AM",
+    "until": "2026-12-27",
+    "url": "https://www.6sqft.com/holiday-season-ride-a-vintage-1930s-subway-around-nyc-2026/"
   },
   "picks": [
     {
@@ -68,30 +68,6 @@
       "url": "https://www.eventbrite.com/e/1989843845507"
     },
     {
-      "cat": "film",
-      "title": "Visconti's L'Innocente, new 4K restoration",
-      "body": "Luchino Visconti's final film returns for its 50th anniversary in a new restoration, with a one-week run at Film Forum.",
-      "meta": "Film Forum · ticketed",
-      "place": "Film Forum, West Village",
-      "boro": "Manhattan",
-      "day": "2026-12-14",
-      "until": "2026-12-17",
-      "url": "https://filmforum.org/film/luchino-viscontis-linnocente"
-    },
-    {
-      "cat": "music",
-      "title": "LYNY at Brooklyn Steel",
-      "body": "A late Friday night show at the 1,800-capacity East Williamsburg room, with doors at 10 PM.",
-      "meta": "Brooklyn Steel · from $37 before fees",
-      "place": "Brooklyn Steel, East Williamsburg",
-      "boro": "Brooklyn",
-      "day": "2026-12-18",
-      "time24": "22:00",
-      "timeText": "10:00 PM",
-      "until": "2026-12-18",
-      "url": "https://www.songkick.com/es/concerts/43429534-lyny-at-brooklyn-steel"
-    },
-    {
       "cat": "music",
       "title": "Manchester Forever: Smiths and Oasis tributes",
       "body": "A Friday night of Smiths and Oasis covers at the Wythe Avenue bowling-and-music hall, with The Smiths Tribute NYC on the bill.",
@@ -125,6 +101,32 @@
       "day": "2026-12-19",
       "until": "2026-12-20",
       "url": "https://www.brooklynflea.com/Locations"
+    },
+    {
+      "cat": "food",
+      "title": "Nerdy Holiday Market in Williamsburg",
+      "body": "Kage Kickback brings its nerdy holiday market to Williamsburg for the first time. Free entry, 1 to 8 PM on Sunday.",
+      "meta": "Williamsburg · free",
+      "place": "Williamsburg",
+      "boro": "Brooklyn",
+      "day": "2026-12-20",
+      "time24": "13:00",
+      "timeText": "1:00 PM",
+      "until": "2026-12-20",
+      "url": "https://secretnyc.co/what-to-do-this-weekend-nyc/"
+    },
+    {
+      "cat": "holiday",
+      "title": "Brooklyn Nutcracker at City Tech",
+      "body": "Brooklyn Ballet's reimagined Nutcracker plays Dec 19 and 20 at 3 PM in Downtown Brooklyn.",
+      "meta": "The Theater at City Tech · ticketed",
+      "place": "City Tech Theater, Downtown Brooklyn",
+      "boro": "Brooklyn",
+      "day": "2026-12-19",
+      "time24": "15:00",
+      "timeText": "3:00 PM",
+      "until": "2026-12-20",
+      "url": "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker"
     }
   ],
   "facts": [
@@ -141,12 +143,6 @@
   ],
   "countdowns": [
     {
-      "date": "2026-12-18",
-      "title": "Lantern Festival goes daily",
-      "body": "Queens County Farm's lantern show runs every night from Dec 18 to Jan 3.",
-      "url": "https://qns.com/2026/10/winter-lantern-festival-queens-2026/"
-    },
-    {
       "date": "2026-12-19",
       "title": "Last Brooklyn Nutcracker weekend",
       "body": "Brooklyn Ballet's final shows are Dec 19 at 3 PM and Dec 20 at 3 PM.",
@@ -157,6 +153,12 @@
       "title": "Werwulf opens at Nitehawk",
       "body": "Robert Eggers' new film opens Dec 25 at Nitehawk Williamsburg, with midnight weekend shows.",
       "url": "https://nitehawkcinema.com/williamsburg/movies/werwulf/"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "New Year's Eve in Times Square",
+      "body": "The ball drop closes out 2026. Check the official site for details.",
+      "url": "https://www.timessquarenyc.org/nye/nye-live"
     }
   ],
   "sources": [
@@ -220,6 +222,7 @@
     "https://www.mcny.org/press-release-after-dark",
     "https://www.monitor.noaa.gov/150th/construction.html",
     "https://www.nybg.org/",
+    "https://www.nycforfree.co/events/nyc-holiday-nostalgia-rides-2026",
     "https://www.nycforfree.co/events/shop-small-greenpoint-fall-crawl",
     "https://www.nycforfree.co/events/the-100th-macys-thanksgiving-day-parade",
     "https://www.nyctourism.com/events/new-york-botanical-garden-holiday-train-show1",
