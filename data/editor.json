@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "headline": {
-    "title": "Ride a 1930s subway car this Sunday",
-    "body": "The Holiday Nostalgia Train runs vintage cars from 2 Av–Houston St and 96 St–2 Av, 10 AM to 5 PM. Free with a regular fare.",
-    "meta": "F at 2 Av and Q at 96 St · subway fare",
-    "day": "2026-12-20",
-    "timeText": "10:00 AM",
-    "until": "2026-12-27",
-    "url": "https://www.6sqft.com/holiday-season-ride-a-vintage-1930s-subway-around-nyc-2026/"
+    "title": "Smiths and Oasis covers on Wythe tonight",
+    "body": "Brooklyn Bowl turns Friday night into a Manchester singalong, with The Smiths Tribute NYC on the bill. Walk over from Greenpoint.",
+    "meta": "Brooklyn Bowl, Williamsburg · 18+, ticketed",
+    "day": "2026-12-18",
+    "timeText": "8:00 PM",
+    "until": "2026-12-18",
+    "url": "https://www.brooklynbowl.com/brooklyn/events/detail/manchester-forever-the-smiths-oasis-tributes-k7vgf_onkwdol"
   },
   "picks": [
     {
@@ -68,30 +68,6 @@
       "url": "https://www.eventbrite.com/e/1989843845507"
     },
     {
-      "cat": "music",
-      "title": "Manchester Forever: Smiths and Oasis tributes",
-      "body": "A Friday night of Smiths and Oasis covers at the Wythe Avenue bowling-and-music hall, with The Smiths Tribute NYC on the bill.",
-      "meta": "Brooklyn Bowl · 18+, ticketed",
-      "place": "Brooklyn Bowl, Williamsburg",
-      "boro": "Brooklyn",
-      "day": "2026-12-18",
-      "time24": "20:00",
-      "timeText": "8:00 PM",
-      "until": "2026-12-18",
-      "url": "https://www.brooklynbowl.com/brooklyn/events/detail/manchester-forever-the-smiths-oasis-tributes-k7vgf_onkwdol"
-    },
-    {
-      "cat": "film",
-      "title": "The Holidays at Metrograph",
-      "body": "A curated run of could-be Christmas movies on the Lower East Side, with Eyes Wide Shut, Fanny and Alexander, Carol and Batman Returns on the list.",
-      "meta": "Metrograph · ticketed",
-      "place": "Metrograph, Lower East Side",
-      "boro": "Manhattan",
-      "day": "2026-12-18",
-      "until": "2027-01-03",
-      "url": "https://metrograph.com/"
-    },
-    {
       "cat": "food",
       "title": "Brooklyn Flea under the Dumbo Archway",
       "body": "The weekend flea runs under the Manhattan Bridge archway through Dec 20, a handy stop for vintage finds and holiday gifts.",
@@ -116,17 +92,39 @@
       "url": "https://secretnyc.co/what-to-do-this-weekend-nyc/"
     },
     {
+      "cat": "city",
+      "title": "Ride a 1930s subway car this Sunday",
+      "body": "The Holiday Nostalgia Train runs vintage cars from 2 Av and 96 St, 10 AM to 5 PM. Free with a regular fare.",
+      "meta": "F at 2 Av, Q at 96 St · subway fare",
+      "place": "2 Av station, Lower East Side",
+      "boro": "Manhattan",
+      "day": "2026-12-20",
+      "time24": "10:00",
+      "timeText": "10:00 AM",
+      "until": "2026-12-27",
+      "url": "https://www.6sqft.com/holiday-season-ride-a-vintage-1930s-subway-around-nyc-2026/"
+    },
+    {
+      "cat": "art",
+      "title": "William Klein: Vintage + Fashion",
+      "body": "Nearly 50 photographs from 1954 to the mid-1960s, pairing Klein's street work with fashion, in his centennial year.",
+      "meta": "Howard Greenberg Gallery · check hours",
+      "place": "Howard Greenberg Gallery, Midtown",
+      "boro": "Manhattan",
+      "day": "2026-12-18",
+      "until": "2027-01-27",
+      "url": "https://www.howardgreenberg.com/artists/william-klein"
+    },
+    {
       "cat": "holiday",
-      "title": "Brooklyn Nutcracker at City Tech",
-      "body": "Brooklyn Ballet's reimagined Nutcracker plays Dec 19 and 20 at 3 PM in Downtown Brooklyn.",
-      "meta": "The Theater at City Tech · ticketed",
-      "place": "City Tech Theater, Downtown Brooklyn",
+      "title": "Dyker Heights Christmas Lights",
+      "body": "The Brooklyn block displays are lit for their 40th season through New Year's Eve. Densest on 83rd to 86th Streets. Free to walk.",
+      "meta": "Dyker Heights · free, crowded weekends",
+      "place": "83rd to 86th Streets, Dyker Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-19",
-      "time24": "15:00",
-      "timeText": "3:00 PM",
-      "until": "2026-12-20",
-      "url": "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker"
+      "day": "2026-12-18",
+      "until": "2026-12-31",
+      "url": "https://www.amny.com/news/dyker-heights-christmas-lights-2026-everything-to-know-before-you-go/"
     }
   ],
   "facts": [
@@ -206,6 +204,7 @@
     "https://www.6sqft.com/bryant-parks-winter-village-opens-for-the-2026-holiday-season/",
     "https://www.6sqft.com/holiday-season-ride-a-vintage-1930s-subway-around-nyc-2026/",
     "https://www.6sqft.com/nyc-best-holiday-markets-2026/",
+    "https://www.amny.com/news/dyker-heights-christmas-lights-2026-everything-to-know-before-you-go/",
     "https://www.amny.com/news/skate-at-domino-park-returns-to-williamsburg-for-third-season/",
     "https://www.artrabbit.com/events/william-klein-vintage-fashion",
     "https://www.bbg.org/lightscape",
@@ -218,8 +217,10 @@
     "https://www.eventbrite.com/e/1989844734165",
     "https://www.eventbrite.com/e/2001247633544",
     "https://www.hebcal.com/holidays/chanukah-2026",
+    "https://www.howardgreenberg.com/artists/william-klein",
     "https://www.jambase.com/article/music-hall-williamsburg-brooklyn-close-2026",
     "https://www.mcny.org/press-release-after-dark",
+    "https://www.meer.com/en/115547-klein-plus-vintage-plus-fashion",
     "https://www.monitor.noaa.gov/150th/construction.html",
     "https://www.nybg.org/",
     "https://www.nycforfree.co/events/nyc-holiday-nostalgia-rides-2026",
