@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "headline": {
-    "title": "Smiths and Oasis covers on Wythe tonight",
-    "body": "Brooklyn Bowl turns Friday night into a Manchester singalong, with The Smiths Tribute NYC on the bill. Walk over from Greenpoint.",
-    "meta": "Brooklyn Bowl, Williamsburg · 18+, ticketed",
-    "day": "2026-12-18",
+    "title": "Tab Benoit at Brooklyn Bowl tonight",
+    "body": "Louisiana blues guitarist Tab Benoit plays Wythe Avenue with Bonerama opening. A short walk from Greenpoint for a Saturday night.",
+    "meta": "Brooklyn Bowl, Williamsburg · 21+, ticketed",
+    "day": "2026-12-19",
     "timeText": "8:00 PM",
-    "until": "2026-12-18",
-    "url": "https://www.brooklynbowl.com/brooklyn/events/detail/manchester-forever-the-smiths-oasis-tributes-k7vgf_onkwdol"
+    "until": "2026-12-19",
+    "url": "https://www.brooklynbowl.com/brooklyn/events/detail/tab-benoit-k7vgf_8mxyofv"
   },
   "picks": [
     {
@@ -17,7 +17,7 @@
       "meta": "Brooklyn Botanic Garden · ticketed",
       "place": "Brooklyn Botanic Garden, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-14",
+      "day": "2026-12-19",
       "until": "2027-01-03",
       "url": "https://www.bbg.org/lightscape"
     },
@@ -28,7 +28,7 @@
       "meta": "MCNY · admission",
       "place": "Museum of the City of New York, East Harlem",
       "boro": "Manhattan",
-      "day": "2026-12-14",
+      "day": "2026-12-19",
       "until": "2027-04-25",
       "url": "https://www.mcny.org/press-release-after-dark"
     },
@@ -39,7 +39,7 @@
       "meta": "Queens County Farm Museum · from $18",
       "place": "Queens County Farm Museum, Glen Oaks",
       "boro": "Queens",
-      "day": "2026-12-14",
+      "day": "2026-12-19",
       "time24": "17:30",
       "timeText": "5:30 PM",
       "until": "2027-01-03",
@@ -52,20 +52,22 @@
       "meta": "Domino Park · ticketed, rentals extra",
       "place": "Domino Park, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-14",
+      "day": "2026-12-19",
       "until": "2027-02-21",
       "url": "https://dominopark.com/ice-skating"
     },
     {
       "cat": "music",
       "title": "Son Lux at Pioneer Works",
-      "body": "Two nights in the Red Hook arts center's main hall, with Samora Pinderhughes and Holland Andrews on the bill.",
+      "body": "Night two in the Red Hook arts center's main hall, with Samora Pinderhughes and Holland Andrews on the bill. Doors early, 8 PM show.",
       "meta": "Pioneer Works · ticketed",
       "place": "Pioneer Works, Red Hook",
       "boro": "Brooklyn",
-      "day": "2026-12-18",
+      "day": "2026-12-19",
       "until": "2026-12-19",
-      "url": "https://www.eventbrite.com/e/1989843845507"
+      "url": "https://www.eventbrite.com/e/1989844734165",
+      "time24": "20:00",
+      "timeText": "8:00 PM"
     },
     {
       "cat": "food",
@@ -105,47 +107,32 @@
       "url": "https://www.6sqft.com/holiday-season-ride-a-vintage-1930s-subway-around-nyc-2026/"
     },
     {
-      "cat": "art",
-      "title": "William Klein: Vintage + Fashion",
-      "body": "Nearly 50 photographs from 1954 to the mid-1960s, pairing Klein's street work with fashion, in his centennial year.",
-      "meta": "Howard Greenberg Gallery · check hours",
-      "place": "Howard Greenberg Gallery, Midtown",
-      "boro": "Manhattan",
-      "day": "2026-12-18",
-      "until": "2027-01-27",
-      "url": "https://www.howardgreenberg.com/artists/william-klein"
-    },
-    {
       "cat": "holiday",
-      "title": "Dyker Heights Christmas Lights",
-      "body": "The Brooklyn block displays are lit for their 40th season through New Year's Eve. Densest on 83rd to 86th Streets. Free to walk.",
-      "meta": "Dyker Heights · free, crowded weekends",
-      "place": "83rd to 86th Streets, Dyker Heights",
+      "title": "The Brooklyn Nutcracker, final weekend",
+      "body": "Brooklyn Ballet's reimagined Nutcracker plays its last two matinees at City Tech in Downtown Brooklyn. About two hours with intermission.",
+      "meta": "Theater at City Tech · ticketed",
+      "place": "Theater at City Tech, Downtown Brooklyn",
       "boro": "Brooklyn",
-      "day": "2026-12-18",
-      "until": "2026-12-31",
-      "url": "https://www.amny.com/news/dyker-heights-christmas-lights-2026-everything-to-know-before-you-go/"
+      "day": "2026-12-19",
+      "time24": "15:00",
+      "timeText": "3:00 PM",
+      "until": "2026-12-20",
+      "url": "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker"
     }
   ],
   "facts": [
     {
       "c": "Greenpoint history",
-      "t": "The USS Monitor's hull was built at Greenpoint's Continental Iron Works and launched Jan 30, 1862, in roughly 100 days from the start of construction.",
-      "src": "https://www.monitor.noaa.gov/150th/construction.html"
+      "t": "Newtown Creek, the Greenpoint and Queens border waterway, was finalized on the federal Superfund National Priorities List on September 29, 2010.",
+      "src": "https://www.govinfo.gov/content/pkg/FR-2010-09-29/html/2010-24313.htm"
     },
     {
-      "c": "Music",
-      "t": "The Music Hall of Williamsburg, a Bedford Avenue concert room, will close after 2026 because its owner is not renewing the lease.",
-      "src": "https://greenpointers.com/2025/12/19/greenpoint-this-week-zohran-visits-the-library-music-hall-of-williamsburg-closing-and-more"
+      "c": "Greenpoint history",
+      "t": "The USS Monitor's hull was built at Greenpoint's Continental Iron Works and launched Jan 30, 1862, in roughly 100 days from the start of construction.",
+      "src": "https://www.monitor.noaa.gov/150th/construction.html"
     }
   ],
   "countdowns": [
-    {
-      "date": "2026-12-19",
-      "title": "Last Brooklyn Nutcracker weekend",
-      "body": "Brooklyn Ballet's final shows are Dec 19 at 3 PM and Dec 20 at 3 PM.",
-      "url": "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker"
-    },
     {
       "date": "2026-12-25",
       "title": "Werwulf opens at Nitehawk",
@@ -210,12 +197,14 @@
     "https://www.bbg.org/lightscape",
     "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker",
     "https://www.brooklynbowl.com/brooklyn/events/detail/manchester-forever-the-smiths-oasis-tributes-k7vgf_onkwdol",
+    "https://www.brooklynbowl.com/brooklyn/events/detail/tab-benoit-k7vgf_8mxyofv",
     "https://www.brooklynflea.com/Locations",
     "https://www.digitalcameraworld.com/photography/galleries-and-exhibitions/he-photographed-a-ramone-in-queens-and-blues-legends-on-a-floral-sofa-but-this-new-york-photographers-real-passion-is-everyday-people",
     "https://www.e-flux.com/criticism/6782494/laia-abril-s-on-rape-and-institutional-failure",
     "https://www.eventbrite.com/e/1989843845507",
     "https://www.eventbrite.com/e/1989844734165",
     "https://www.eventbrite.com/e/2001247633544",
+    "https://www.govinfo.gov/content/pkg/FR-2010-09-29/html/2010-24313.htm",
     "https://www.hebcal.com/holidays/chanukah-2026",
     "https://www.howardgreenberg.com/artists/william-klein",
     "https://www.jambase.com/article/music-hall-williamsburg-brooklyn-close-2026",
