@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "headline": {
-    "title": "Tab Benoit at Brooklyn Bowl tonight",
-    "body": "Louisiana blues guitarist Tab Benoit plays Wythe Avenue with Bonerama opening. A short walk from Greenpoint for a Saturday night.",
-    "meta": "Brooklyn Bowl, Williamsburg · 21+, ticketed",
-    "day": "2026-12-19",
-    "timeText": "8:00 PM",
-    "until": "2026-12-19",
-    "url": "https://www.brooklynbowl.com/brooklyn/events/detail/tab-benoit-k7vgf_8mxyofv"
+    "title": "Nerdy Holiday Market, Williamsburg",
+    "body": "Kage Kickback's third nerdy holiday market lands in Williamsburg for the first time today, free entry, 1 to 8 PM. Easy stop for gifts and geeky finds.",
+    "meta": "Williamsburg · free",
+    "day": "2026-12-20",
+    "timeText": "1:00 PM",
+    "until": "2026-12-20",
+    "url": "https://secretnyc.co/what-to-do-this-weekend-nyc/"
   },
   "picks": [
     {
@@ -17,7 +17,7 @@
       "meta": "Brooklyn Botanic Garden · ticketed",
       "place": "Brooklyn Botanic Garden, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-19",
+      "day": "2026-12-20",
       "until": "2027-01-03",
       "url": "https://www.bbg.org/lightscape"
     },
@@ -28,7 +28,7 @@
       "meta": "MCNY · admission",
       "place": "Museum of the City of New York, East Harlem",
       "boro": "Manhattan",
-      "day": "2026-12-19",
+      "day": "2026-12-20",
       "until": "2027-04-25",
       "url": "https://www.mcny.org/press-release-after-dark"
     },
@@ -39,7 +39,7 @@
       "meta": "Queens County Farm Museum · from $18",
       "place": "Queens County Farm Museum, Glen Oaks",
       "boro": "Queens",
-      "day": "2026-12-19",
+      "day": "2026-12-20",
       "time24": "17:30",
       "timeText": "5:30 PM",
       "until": "2027-01-03",
@@ -52,46 +52,9 @@
       "meta": "Domino Park · ticketed, rentals extra",
       "place": "Domino Park, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-19",
+      "day": "2026-12-20",
       "until": "2027-02-21",
       "url": "https://dominopark.com/ice-skating"
-    },
-    {
-      "cat": "music",
-      "title": "Son Lux at Pioneer Works",
-      "body": "Night two in the Red Hook arts center's main hall, with Samora Pinderhughes and Holland Andrews on the bill. Doors early, 8 PM show.",
-      "meta": "Pioneer Works · ticketed",
-      "place": "Pioneer Works, Red Hook",
-      "boro": "Brooklyn",
-      "day": "2026-12-19",
-      "until": "2026-12-19",
-      "url": "https://www.eventbrite.com/e/1989844734165",
-      "time24": "20:00",
-      "timeText": "8:00 PM"
-    },
-    {
-      "cat": "food",
-      "title": "Brooklyn Flea under the Dumbo Archway",
-      "body": "The weekend flea runs under the Manhattan Bridge archway through Dec 20, a handy stop for vintage finds and holiday gifts.",
-      "meta": "Dumbo · check site for hours",
-      "place": "Dumbo Archway, Dumbo",
-      "boro": "Brooklyn",
-      "day": "2026-12-19",
-      "until": "2026-12-20",
-      "url": "https://www.brooklynflea.com/Locations"
-    },
-    {
-      "cat": "food",
-      "title": "Nerdy Holiday Market in Williamsburg",
-      "body": "Kage Kickback brings its nerdy holiday market to Williamsburg for the first time. Free entry, 1 to 8 PM on Sunday.",
-      "meta": "Williamsburg · free",
-      "place": "Williamsburg",
-      "boro": "Brooklyn",
-      "day": "2026-12-20",
-      "time24": "13:00",
-      "timeText": "1:00 PM",
-      "until": "2026-12-20",
-      "url": "https://secretnyc.co/what-to-do-this-weekend-nyc/"
     },
     {
       "cat": "city",
@@ -108,28 +71,56 @@
     },
     {
       "cat": "holiday",
-      "title": "The Brooklyn Nutcracker, final weekend",
-      "body": "Brooklyn Ballet's reimagined Nutcracker plays its last two matinees at City Tech in Downtown Brooklyn. About two hours with intermission.",
-      "meta": "Theater at City Tech · ticketed",
-      "place": "Theater at City Tech, Downtown Brooklyn",
+      "title": "Dyker Heights Christmas lights",
+      "body": "Brooklyn's over-the-top house displays glow from dusk to 9 or 10 PM, best on 83rd to 86th Streets between 11th and 13th Avenues. Free to walk.",
+      "meta": "Dyker Heights · free",
+      "place": "Dyker Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-19",
-      "time24": "15:00",
-      "timeText": "3:00 PM",
-      "until": "2026-12-20",
-      "url": "https://www.brooklynballet.org/company/performances/brooklyn-nutcracker"
+      "day": "2026-12-20",
+      "time24": "16:30",
+      "timeText": "4:30 PM",
+      "until": "2026-12-31",
+      "url": "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/"
+    },
+    {
+      "cat": "art",
+      "title": "Art of Manga at the Brooklyn Museum",
+      "body": "The first major show in the Americas to treat manga as fine art, with a companion show of earlier Japanese art from the collection.",
+      "meta": "Brooklyn Museum · admission",
+      "place": "Brooklyn Museum, Prospect Heights",
+      "boro": "Brooklyn",
+      "day": "2026-12-20",
+      "until": "2027-01-31",
+      "url": "https://brooklynmuseum.org/exhibitions"
+    },
+    {
+      "cat": "art",
+      "title": "Laia Abril: On Rape and Institutional Failure",
+      "body": "The photographer's long-form project on how institutions respond to sexual violence, on view at ICP through Jan 4.",
+      "meta": "ICP · admission",
+      "place": "International Center of Photography, Lower East Side",
+      "boro": "Manhattan",
+      "day": "2026-12-20",
+      "until": "2027-01-04",
+      "url": "https://www.icp.org/exhibitions"
+    },
+    {
+      "cat": "food",
+      "title": "Union Square Holiday Market",
+      "body": "Over 180 food and craft booths for last-minute gifts and snacks, running through Christmas Eve.",
+      "meta": "Union Square · free entry",
+      "place": "Union Square, Manhattan",
+      "boro": "Manhattan",
+      "day": "2026-12-20",
+      "until": "2026-12-24",
+      "url": "https://urbanspacemarkets.com/pages/union-square"
     }
   ],
   "facts": [
     {
-      "c": "Greenpoint history",
-      "t": "Newtown Creek, the Greenpoint and Queens border waterway, was finalized on the federal Superfund National Priorities List on September 29, 2010.",
-      "src": "https://www.govinfo.gov/content/pkg/FR-2010-09-29/html/2010-24313.htm"
-    },
-    {
-      "c": "Greenpoint history",
-      "t": "The USS Monitor's hull was built at Greenpoint's Continental Iron Works and launched Jan 30, 1862, in roughly 100 days from the start of construction.",
-      "src": "https://www.monitor.noaa.gov/150th/construction.html"
+      "c": "Williamsburg music",
+      "t": "The Music Hall of Williamsburg, the North 6th Street concert room, will close after 2026 because its owner is not renewing the lease.",
+      "src": "https://www.jambase.com/article/music-hall-williamsburg-brooklyn-close-2026"
     }
   ],
   "countdowns": [
@@ -149,6 +140,7 @@
   "sources": [
     "https://airmail.news/arts-intel/events/the-holidays-at-metrograph",
     "https://anthologyfilmarchives.org/",
+    "https://brooklynmuseum.org/exhibitions",
     "https://brooklynmuseum.org/exhibitions/iris-van-herpen",
     "https://brownstoner.com/brooklyn-life/brooklyn-holiday-markets-2026/",
     "https://bryantpark.org/amenities/bank-of-america-winter-village-at-bryant-park",
@@ -175,6 +167,7 @@
     "https://secretnyc.co/best-things-to-do-nyc-december-2026/",
     "https://secretnyc.co/brooklyn-music-hall-of-williamsburg-closing-after-2026/",
     "https://secretnyc.co/bryant-park-winter-village-opening-tree-lighting-2026/",
+    "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/",
     "https://secretnyc.co/nyc-holiday-markets-2026-christmas-markets-schedule/",
     "https://secretnyc.co/rockefeller-center-christmas-tree-2026-details/",
     "https://secretnyc.co/urbanspace-union-square-holiday-market-2026/",
@@ -207,6 +200,7 @@
     "https://www.govinfo.gov/content/pkg/FR-2010-09-29/html/2010-24313.htm",
     "https://www.hebcal.com/holidays/chanukah-2026",
     "https://www.howardgreenberg.com/artists/william-klein",
+    "https://www.icp.org/exhibitions",
     "https://www.jambase.com/article/music-hall-williamsburg-brooklyn-close-2026",
     "https://www.mcny.org/press-release-after-dark",
     "https://www.meer.com/en/115547-klein-plus-vintage-plus-fashion",
