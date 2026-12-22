@@ -1,24 +1,38 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "headline": {
-    "title": "Holiday classics at Nitehawk, Williamsburg",
-    "body": "Nitehawk's Holiday Show Spectacular runs through Dec 31: dinner and a Christmas favorite, a short walk from the G at Nassau Av.",
-    "meta": "Nitehawk Williamsburg · $15 to $18",
-    "day": "2026-12-21",
-    "until": "2026-12-31",
-    "url": "https://nitehawkcinema.com/williamsburg/film-series/holiday-spectacular"
+    "title": "Mekas at Anthology tonight, 35mm",
+    "body": "Jonas Mekas's Reminiscences of a Journey to Lithuania screens on 35mm at Anthology Film Archives, part of its Essential Cinema series.",
+    "meta": "Anthology Film Archives, East Village · check site for price",
+    "day": "2026-12-22",
+    "timeText": "7:00 PM",
+    "until": "2026-12-22",
+    "url": "https://www.anthologyfilmarchives.org/"
   },
   "picks": [
     {
       "cat": "film",
       "title": "Nitehawk Holiday Show Spectacular",
-      "body": "Dinner-and-a-movie holiday classics all month in Williamsburg, from A Christmas Story to It's a Wonderful Life. See site for showtimes.",
+      "body": "Dinner-and-a-movie holiday classics in Williamsburg. It's a Wonderful Life screens Dec 26 at 11 AM; see site for the full schedule.",
       "meta": "Nitehawk Williamsburg · $15 to $18",
       "place": "Nitehawk Cinema, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-21",
+      "day": "2026-12-22",
       "until": "2026-12-31",
       "url": "https://nitehawkcinema.com/williamsburg/film-series/holiday-spectacular"
+    },
+    {
+      "cat": "film",
+      "title": "Black Narcissus on Christmas Eve, Metrograph",
+      "body": "The Holidays at Metrograph runs to Jan 9 with 35mm classics. Black Narcissus plays Dec 24 at 5:10 PM, with more shows Dec 26 and 27.",
+      "meta": "Metrograph · tickets limited",
+      "place": "Metrograph, Lower East Side",
+      "boro": "Manhattan",
+      "day": "2026-12-24",
+      "time24": "17:10",
+      "timeText": "5:10 PM",
+      "until": "2027-01-09",
+      "url": "https://metrograph.com/holidays-at-metrograph/"
     },
     {
       "cat": "holiday",
@@ -33,60 +47,14 @@
     },
     {
       "cat": "holiday",
-      "title": "Holiday Train Show at NYBG",
-      "body": "Model trains zip past miniature NYC landmarks built from plant parts, including a new replica of One Vanderbilt.",
-      "meta": "NY Botanical Garden · timed tickets",
-      "place": "New York Botanical Garden, Bronx",
-      "boro": "the Bronx",
-      "day": "2026-12-21",
-      "until": "2027-01-10",
-      "url": "https://www.nybg.org/"
-    },
-    {
-      "cat": "art",
-      "title": "Gingerbread NYC: Iconic New York",
-      "body": "Bakers from all five boroughs build city landmarks out of gingerbread at the fifth annual Great Borough Bake-Off.",
-      "meta": "MCNY · admission, free Wednesdays",
-      "place": "Museum of the City of New York, East Harlem",
-      "boro": "Manhattan",
-      "day": "2026-12-21",
-      "until": "2027-01-18",
-      "url": "https://www.mcny.org/node/8177"
-    },
-    {
-      "cat": "holiday",
       "title": "Lightscape at Brooklyn Botanic Garden",
       "body": "A walk-through light show among the garden's trees and paths, open now through Jan 3. Book a timed ticket.",
       "meta": "Brooklyn Botanic Garden · ticketed",
       "place": "Brooklyn Botanic Garden, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-21",
+      "day": "2026-12-22",
       "until": "2027-01-03",
       "url": "https://www.bbg.org/lightscape"
-    },
-    {
-      "cat": "holiday",
-      "title": "Winter Lantern Festival, Queens County Farm",
-      "body": "Handmade lantern displays on the farm in Glen Oaks. Thu to Sun evenings to Dec 17, then daily to Jan 3, 5:30 to 10 PM.",
-      "meta": "Queens County Farm Museum · from $18",
-      "place": "Queens County Farm Museum, Glen Oaks",
-      "boro": "Queens",
-      "day": "2026-12-21",
-      "time24": "17:30",
-      "timeText": "5:30 PM",
-      "until": "2027-01-03",
-      "url": "https://secretnyc.co/winter-lantern-festival-queens-county-farm-museum/"
-    },
-    {
-      "cat": "city",
-      "title": "SKATE at Domino Park",
-      "body": "The waterfront rink under the Williamsburg Bridge is in its third season, open Nov 9 through Feb 21 with skyline views.",
-      "meta": "Domino Park · ticketed, rentals extra",
-      "place": "Domino Park, Williamsburg",
-      "boro": "Brooklyn",
-      "day": "2026-12-21",
-      "until": "2027-02-21",
-      "url": "https://dominopark.com/ice-skating"
     },
     {
       "cat": "holiday",
@@ -95,11 +63,22 @@
       "meta": "Dyker Heights · free",
       "place": "Dyker Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-21",
+      "day": "2026-12-22",
       "time24": "16:30",
       "timeText": "4:30 PM",
       "until": "2026-12-31",
       "url": "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/"
+    },
+    {
+      "cat": "city",
+      "title": "SKATE at Domino Park",
+      "body": "The waterfront rink under the Williamsburg Bridge is in its third season, open Nov 9 through Feb 21 with skyline views.",
+      "meta": "Domino Park · ticketed, rentals extra",
+      "place": "Domino Park, Williamsburg",
+      "boro": "Brooklyn",
+      "day": "2026-12-22",
+      "until": "2027-02-21",
+      "url": "https://dominopark.com/ice-skating"
     },
     {
       "cat": "art",
@@ -108,34 +87,62 @@
       "meta": "Brooklyn Museum · admission",
       "place": "Brooklyn Museum, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-21",
+      "day": "2026-12-22",
       "until": "2027-01-31",
       "url": "https://brooklynmuseum.org/exhibitions"
     },
     {
-      "cat": "food",
-      "title": "Union Square Holiday Market",
-      "body": "Over 180 food and craft booths for last-minute gifts and snacks, running through Christmas Eve.",
-      "meta": "Union Square · free entry",
-      "place": "Union Square, Manhattan",
-      "boro": "Manhattan",
-      "day": "2026-12-21",
-      "until": "2026-12-24",
-      "url": "https://urbanspacemarkets.com/pages/union-square"
+      "cat": "music",
+      "title": "NYE at Jupiter Disco",
+      "body": "A seven-DJ New Year's Eve night on Flushing Ave with DJ Shannon, Elephantglasses, HunnyBunny, Nishevitha, TEE EM DEE, theoretic and Ursula.",
+      "meta": "Jupiter Disco · ticketed, 7 PM to 4 AM",
+      "place": "Jupiter Disco, Williamsburg",
+      "boro": "Brooklyn",
+      "day": "2026-12-31",
+      "time24": "19:00",
+      "timeText": "7:00 PM",
+      "until": "2026-12-31",
+      "url": "https://events.extrachill.com/events/nye-dj-shannon-elephantglasses-hunnybunny-nishevitha-tee-em-dee-theoretic-ursula-at-jupiter-disco"
+    },
+    {
+      "cat": "music",
+      "title": "Public Records New Year's Eve",
+      "body": "A 10-hour overnight party of deep, rolling grooves with Cinthie, Jeremy Sylvester, Fred P and Kim Ann Foxman. Doors at 9 PM.",
+      "meta": "Public Records · ticketed",
+      "place": "Public Records, Gowanus",
+      "boro": "Brooklyn",
+      "day": "2026-12-31",
+      "time24": "21:00",
+      "timeText": "9:00 PM",
+      "until": "2026-12-31",
+      "url": "https://ma.to/event/new-years-party-animals-2026-2027-31-dec-2026"
+    },
+    {
+      "cat": "city",
+      "title": "New Year's Eve fireworks, Prospect Park",
+      "body": "The 46th annual free celebration at Grand Army Plaza: live music from 10 PM, fireworks at midnight. RSVP recommended, not required.",
+      "meta": "Prospect Park Alliance · free",
+      "place": "Grand Army Plaza, Prospect Heights",
+      "boro": "Brooklyn",
+      "day": "2026-12-31",
+      "time24": "22:00",
+      "timeText": "10:00 PM",
+      "until": "2026-12-31",
+      "url": "https://www.prospectpark.org/new-years-eve-fireworks-in-prospect-park/"
     }
   ],
   "facts": [
     {
-      "c": "NYC food and art",
-      "t": "Gingerbread NYC at the Museum of the City of New York is in its fifth year. Bakers from all five boroughs build the city's landmarks out of gingerbread for the show.",
-      "src": "https://www.mcny.org/node/8177"
+      "c": "Greenpoint history",
+      "t": "Greenpoint's Continental Iron Works built more than one Civil War ironclad. The USS Passaic launched in August 1862 and the USS Montauk that October, both after the Monitor.",
+      "src": "https://en.wikipedia.org/wiki/Passaic-class_monitor"
     }
   ],
   "countdowns": [
     {
       "date": "2026-12-25",
       "title": "Werwulf opens at Nitehawk",
-      "body": "Robert Eggers' new film opens Dec 25 at Nitehawk Williamsburg, with midnight weekend shows.",
+      "body": "Robert Eggers' new film opens Dec 25 at Nitehawk Williamsburg.",
       "url": "https://nitehawkcinema.com/williamsburg/movies/werwulf/"
     },
     {
@@ -161,6 +168,8 @@
     "https://dominopark.com/ice-skating",
     "https://en.wikipedia.org/wiki/Continental_Iron_Works",
     "https://en.wikipedia.org/wiki/Greenpoint_oil_spill",
+    "https://en.wikipedia.org/wiki/Passaic-class_monitor",
+    "https://events.extrachill.com/events/nye-dj-shannon-elephantglasses-hunnybunny-nishevitha-tee-em-dee-theoretic-ursula-at-jupiter-disco",
     "https://filmforum.org/",
     "https://filmforum.org/film/luchino-viscontis-linnocente",
     "https://greenpointers.com/2025/12/19/greenpoint-this-week-zohran-visits-the-library-music-hall-of-williamsburg-closing-and-more",
@@ -169,8 +178,10 @@
     "https://greenpointers.com/greenpointers-markets/",
     "https://higherpictures.com/press/curran-hatleberg-2/",
     "https://hyperallergic.com/hyperallergic-fall-2026-new-york-art-guide/",
+    "https://ma.to/event/new-years-party-animals-2026-2027-31-dec-2026",
     "https://ma.to/event/vera-chytilova-x-4-12-dec-2026",
     "https://metrograph.com/events/",
+    "https://metrograph.com/holidays-at-metrograph/",
     "https://nitehawkcinema.com/williamsburg/",
     "https://nitehawkcinema.com/williamsburg/film-series/holiday-spectacular",
     "https://nitehawkcinema.com/williamsburg/movies/werwulf/",
@@ -227,6 +238,8 @@
     "https://www.nycforfree.co/events/the-100th-macys-thanksgiving-day-parade",
     "https://www.nyctourism.com/events/kwanzaa-at-brooklyn-childrens-museum",
     "https://www.nyctourism.com/events/new-york-botanical-garden-holiday-train-show1",
+    "https://www.prospectpark.org/new-years-eve-fireworks-in-prospect-park/",
+    "https://www.screenslate.com/listings/2026-12-22",
     "https://www.songkick.com/concerts/43227827-they-are-gutting-a-body-of-water-at-warsaw",
     "https://www.songkick.com/concerts/43320554-daily-bread-at-brooklyn-steel",
     "https://www.songkick.com/es/concerts/43429534-lyny-at-brooklyn-steel",
