@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "headline": {
-    "title": "Mekas at Anthology tonight, 35mm",
-    "body": "Jonas Mekas's Reminiscences of a Journey to Lithuania screens on 35mm at Anthology Film Archives, part of its Essential Cinema series.",
-    "meta": "Anthology Film Archives, East Village · check site for price",
-    "day": "2026-12-22",
-    "timeText": "7:00 PM",
-    "until": "2026-12-22",
-    "url": "https://www.anthologyfilmarchives.org/"
+    "title": "Dyker Heights lights, free tonight",
+    "body": "Brooklyn's famously over-the-top house displays glow from dusk, best on 83rd to 86th Streets between 11th and 13th Avenues. Bundle up and walk it.",
+    "meta": "Dyker Heights · free",
+    "day": "2026-12-23",
+    "timeText": "4:30 PM",
+    "until": "2026-12-31",
+    "url": "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/"
   },
   "picks": [
     {
@@ -17,7 +17,7 @@
       "meta": "Nitehawk Williamsburg · $15 to $18",
       "place": "Nitehawk Cinema, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "until": "2026-12-31",
       "url": "https://nitehawkcinema.com/williamsburg/film-series/holiday-spectacular"
     },
@@ -52,22 +52,9 @@
       "meta": "Brooklyn Botanic Garden · ticketed",
       "place": "Brooklyn Botanic Garden, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "until": "2027-01-03",
       "url": "https://www.bbg.org/lightscape"
-    },
-    {
-      "cat": "holiday",
-      "title": "Dyker Heights Christmas lights",
-      "body": "Brooklyn's over-the-top house displays glow from dusk to 9 or 10 PM, best on 83rd to 86th Streets between 11th and 13th Avenues. Free to walk.",
-      "meta": "Dyker Heights · free",
-      "place": "Dyker Heights",
-      "boro": "Brooklyn",
-      "day": "2026-12-22",
-      "time24": "16:30",
-      "timeText": "4:30 PM",
-      "until": "2026-12-31",
-      "url": "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/"
     },
     {
       "cat": "city",
@@ -76,7 +63,7 @@
       "meta": "Domino Park · ticketed, rentals extra",
       "place": "Domino Park, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "until": "2027-02-21",
       "url": "https://dominopark.com/ice-skating"
     },
@@ -87,7 +74,7 @@
       "meta": "Brooklyn Museum · admission",
       "place": "Brooklyn Museum, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "until": "2027-01-31",
       "url": "https://brooklynmuseum.org/exhibitions"
     },
@@ -118,17 +105,26 @@
       "url": "https://ma.to/event/new-years-party-animals-2026-2027-31-dec-2026"
     },
     {
-      "cat": "city",
-      "title": "New Year's Eve fireworks, Prospect Park",
-      "body": "The 46th annual free celebration at Grand Army Plaza: live music from 10 PM, fireworks at midnight. RSVP recommended, not required.",
-      "meta": "Prospect Park Alliance · free",
-      "place": "Grand Army Plaza, Prospect Heights",
-      "boro": "Brooklyn",
+      "cat": "art",
+      "title": "William Klein centennial at Howard Greenberg",
+      "body": "Klein + Vintage + Fashion marks the photographer's 100th birthday with vintage prints from his Vogue years and beyond.",
+      "meta": "Howard Greenberg Gallery · free",
+      "place": "Howard Greenberg Gallery, Midtown",
+      "boro": "Manhattan",
+      "day": "2026-12-23",
+      "until": "2027-01-27",
+      "url": "https://www.howardgreenberg.com/artists/william-klein"
+    },
+    {
+      "cat": "film",
+      "title": "Pre-Code New Year's Eve with Lubitsch",
+      "body": "Trouble in Paradise plays Film Forum on Dec 31, with a free bubbly offer at the last show.",
+      "meta": "Film Forum · ticketed",
+      "place": "Film Forum, West Village",
+      "boro": "Manhattan",
       "day": "2026-12-31",
-      "time24": "22:00",
-      "timeText": "10:00 PM",
       "until": "2026-12-31",
-      "url": "https://www.prospectpark.org/new-years-eve-fireworks-in-prospect-park/"
+      "url": "https://filmforum.org/"
     }
   ],
   "facts": [
@@ -210,6 +206,7 @@
     "https://www.6sqft.com/bryant-parks-winter-village-opens-for-the-2026-holiday-season/",
     "https://www.6sqft.com/holiday-season-ride-a-vintage-1930s-subway-around-nyc-2026/",
     "https://www.6sqft.com/nyc-best-holiday-markets-2026/",
+    "https://www.all-about-photo.com/photography-exhibition/4691/william-klein-klein-plus-vintage-plus-fashion",
     "https://www.amny.com/news/dyker-heights-christmas-lights-2026-everything-to-know-before-you-go/",
     "https://www.amny.com/news/skate-at-domino-park-returns-to-williamsburg-for-third-season/",
     "https://www.artrabbit.com/events/william-klein-vintage-fashion",
