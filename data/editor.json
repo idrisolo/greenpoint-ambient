@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "headline": {
     "title": "Dyker Heights lights, free tonight",
-    "body": "Brooklyn's famously over-the-top house displays glow from dusk, best on 83rd to 86th Streets between 11th and 13th Avenues. Bundle up and walk it.",
+    "body": "Christmas Eve is peak night for Brooklyn's over-the-top house displays, best on 83rd to 86th Streets between 11th and 13th Avenues. Bundle up.",
     "meta": "Dyker Heights · free",
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "timeText": "4:30 PM",
     "until": "2026-12-31",
     "url": "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/"
@@ -17,7 +17,7 @@
       "meta": "Nitehawk Williamsburg · $15 to $18",
       "place": "Nitehawk Cinema, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "until": "2026-12-31",
       "url": "https://nitehawkcinema.com/williamsburg/film-series/holiday-spectacular"
     },
@@ -52,7 +52,7 @@
       "meta": "Brooklyn Botanic Garden · ticketed",
       "place": "Brooklyn Botanic Garden, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "until": "2027-01-03",
       "url": "https://www.bbg.org/lightscape"
     },
@@ -63,7 +63,7 @@
       "meta": "Domino Park · ticketed, rentals extra",
       "place": "Domino Park, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "until": "2027-02-21",
       "url": "https://dominopark.com/ice-skating"
     },
@@ -74,7 +74,7 @@
       "meta": "Brooklyn Museum · admission",
       "place": "Brooklyn Museum, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "until": "2027-01-31",
       "url": "https://brooklynmuseum.org/exhibitions"
     },
@@ -111,20 +111,22 @@
       "meta": "Howard Greenberg Gallery · free",
       "place": "Howard Greenberg Gallery, Midtown",
       "boro": "Manhattan",
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "until": "2027-01-27",
       "url": "https://www.howardgreenberg.com/artists/william-klein"
     },
     {
-      "cat": "film",
-      "title": "Pre-Code New Year's Eve with Lubitsch",
-      "body": "Trouble in Paradise plays Film Forum on Dec 31, with a free bubbly offer at the last show.",
-      "meta": "Film Forum · ticketed",
-      "place": "Film Forum, West Village",
-      "boro": "Manhattan",
-      "day": "2026-12-31",
-      "until": "2026-12-31",
-      "url": "https://filmforum.org/"
+      "cat": "music",
+      "title": "Vince Anderson at Union Pool",
+      "body": "The Williamsburg honky-tonk and gospel-soul Monday night staple, on the books for Dec 28 at 8:30 PM.",
+      "meta": "Union Pool · ticket price at venue",
+      "place": "Union Pool, Williamsburg",
+      "boro": "Brooklyn",
+      "day": "2026-12-28",
+      "time24": "20:30",
+      "timeText": "8:30 PM",
+      "until": "2026-12-28",
+      "url": "https://www.union-pool.com/"
     }
   ],
   "facts": [
@@ -225,6 +227,7 @@
     "https://www.howardgreenberg.com/artists/william-klein",
     "https://www.icp.org/exhibitions",
     "https://www.jambase.com/article/music-hall-williamsburg-brooklyn-close-2026",
+    "https://www.jambase.com/concerts/us/new-york/concerts-in-brooklyn",
     "https://www.mcny.org/node/8177",
     "https://www.mcny.org/press-release-after-dark",
     "https://www.meer.com/en/115547-klein-plus-vintage-plus-fashion",
