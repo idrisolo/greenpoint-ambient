@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "headline": {
-    "title": "Dyker Heights lights, free tonight",
-    "body": "Christmas Eve is peak night for Brooklyn's over-the-top house displays, best on 83rd to 86th Streets between 11th and 13th Avenues. Bundle up.",
-    "meta": "Dyker Heights · free",
-    "day": "2026-12-24",
-    "timeText": "4:30 PM",
-    "until": "2026-12-31",
-    "url": "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/"
+    "title": "Lightscape at the Botanic Garden",
+    "body": "A walk-through light show among the garden's trees and paths, open through Jan 3. Book a timed ticket before you go.",
+    "meta": "Brooklyn Botanic Garden · ticketed",
+    "day": "2026-12-25",
+    "until": "2027-01-03",
+    "url": "https://www.bbg.org/lightscape"
   },
   "picks": [
+    {
+      "cat": "holiday",
+      "title": "Dyker Heights Christmas lights",
+      "body": "Brooklyn's over-the-top house displays, best on 83rd to 86th Streets between 11th and 13th Avenues. Bundle up.",
+      "meta": "Dyker Heights · free",
+      "place": "Dyker Heights",
+      "boro": "Brooklyn",
+      "day": "2026-12-25",
+      "until": "2026-12-31",
+      "url": "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/"
+    },
     {
       "cat": "film",
       "title": "Nitehawk Holiday Show Spectacular",
@@ -17,20 +27,18 @@
       "meta": "Nitehawk Williamsburg · $15 to $18",
       "place": "Nitehawk Cinema, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-24",
+      "day": "2026-12-25",
       "until": "2026-12-31",
       "url": "https://nitehawkcinema.com/williamsburg/film-series/holiday-spectacular"
     },
     {
       "cat": "film",
-      "title": "Black Narcissus on Christmas Eve, Metrograph",
-      "body": "The Holidays at Metrograph runs to Jan 9 with 35mm classics. Black Narcissus plays Dec 24 at 5:10 PM, with more shows Dec 26 and 27.",
+      "title": "The Holidays at Metrograph",
+      "body": "35mm classics through Jan 9. Black Narcissus has more shows Dec 26 and 27; check the site for times.",
       "meta": "Metrograph · tickets limited",
       "place": "Metrograph, Lower East Side",
       "boro": "Manhattan",
-      "day": "2026-12-24",
-      "time24": "17:10",
-      "timeText": "5:10 PM",
+      "day": "2026-12-26",
       "until": "2027-01-09",
       "url": "https://metrograph.com/holidays-at-metrograph/"
     },
@@ -52,7 +60,7 @@
       "meta": "Brooklyn Botanic Garden · ticketed",
       "place": "Brooklyn Botanic Garden, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-24",
+      "day": "2026-12-25",
       "until": "2027-01-03",
       "url": "https://www.bbg.org/lightscape"
     },
@@ -63,7 +71,7 @@
       "meta": "Domino Park · ticketed, rentals extra",
       "place": "Domino Park, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-24",
+      "day": "2026-12-25",
       "until": "2027-02-21",
       "url": "https://dominopark.com/ice-skating"
     },
@@ -74,7 +82,7 @@
       "meta": "Brooklyn Museum · admission",
       "place": "Brooklyn Museum, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-24",
+      "day": "2026-12-25",
       "until": "2027-01-31",
       "url": "https://brooklynmuseum.org/exhibitions"
     },
@@ -111,38 +119,19 @@
       "meta": "Howard Greenberg Gallery · free",
       "place": "Howard Greenberg Gallery, Midtown",
       "boro": "Manhattan",
-      "day": "2026-12-24",
+      "day": "2026-12-25",
       "until": "2027-01-27",
       "url": "https://www.howardgreenberg.com/artists/william-klein"
-    },
-    {
-      "cat": "music",
-      "title": "Vince Anderson at Union Pool",
-      "body": "The Williamsburg honky-tonk and gospel-soul Monday night staple, on the books for Dec 28 at 8:30 PM.",
-      "meta": "Union Pool · ticket price at venue",
-      "place": "Union Pool, Williamsburg",
-      "boro": "Brooklyn",
-      "day": "2026-12-28",
-      "time24": "20:30",
-      "timeText": "8:30 PM",
-      "until": "2026-12-28",
-      "url": "https://www.union-pool.com/"
     }
   ],
   "facts": [
     {
       "c": "Greenpoint history",
-      "t": "Greenpoint's Continental Iron Works built more than one Civil War ironclad. The USS Passaic launched in August 1862 and the USS Montauk that October, both after the Monitor.",
-      "src": "https://en.wikipedia.org/wiki/Passaic-class_monitor"
+      "t": "The Greenpoint Avenue Bridge is the sixth bridge at its spot over Newtown Creek. Neziah Bliss built the first drawbridge there in the 1850s. Today it is the J.J. Byrne Memorial Bridge.",
+      "src": "https://wikipedia.com/wiki/J.J._Byrne_Bridge"
     }
   ],
   "countdowns": [
-    {
-      "date": "2026-12-25",
-      "title": "Werwulf opens at Nitehawk",
-      "body": "Robert Eggers' new film opens Dec 25 at Nitehawk Williamsburg.",
-      "url": "https://nitehawkcinema.com/williamsburg/movies/werwulf/"
-    },
     {
       "date": "2026-12-26",
       "title": "Kwanzaa festival begins in Brooklyn",
