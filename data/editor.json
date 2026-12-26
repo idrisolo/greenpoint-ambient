@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "headline": {
     "title": "Lightscape at the Botanic Garden",
     "body": "A walk-through light show among the garden's trees and paths, open through Jan 3. Book a timed ticket before you go.",
     "meta": "Brooklyn Botanic Garden · ticketed",
-    "day": "2026-12-25",
+    "day": "2026-12-26",
     "until": "2027-01-03",
     "url": "https://www.bbg.org/lightscape"
   },
@@ -16,7 +16,7 @@
       "meta": "Dyker Heights · free",
       "place": "Dyker Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "until": "2026-12-31",
       "url": "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/"
     },
@@ -27,7 +27,7 @@
       "meta": "Nitehawk Williamsburg · $15 to $18",
       "place": "Nitehawk Cinema, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "until": "2026-12-31",
       "url": "https://nitehawkcinema.com/williamsburg/film-series/holiday-spectacular"
     },
@@ -54,24 +54,13 @@
       "url": "https://www.nyctourism.com/events/kwanzaa-at-brooklyn-childrens-museum"
     },
     {
-      "cat": "holiday",
-      "title": "Lightscape at Brooklyn Botanic Garden",
-      "body": "A walk-through light show among the garden's trees and paths, open now through Jan 3. Book a timed ticket.",
-      "meta": "Brooklyn Botanic Garden · ticketed",
-      "place": "Brooklyn Botanic Garden, Prospect Heights",
-      "boro": "Brooklyn",
-      "day": "2026-12-25",
-      "until": "2027-01-03",
-      "url": "https://www.bbg.org/lightscape"
-    },
-    {
       "cat": "city",
       "title": "SKATE at Domino Park",
       "body": "The waterfront rink under the Williamsburg Bridge is in its third season, open Nov 9 through Feb 21 with skyline views.",
       "meta": "Domino Park · ticketed, rentals extra",
       "place": "Domino Park, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "until": "2027-02-21",
       "url": "https://dominopark.com/ice-skating"
     },
@@ -82,7 +71,7 @@
       "meta": "Brooklyn Museum · admission",
       "place": "Brooklyn Museum, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "until": "2027-01-31",
       "url": "https://brooklynmuseum.org/exhibitions"
     },
@@ -119,12 +108,39 @@
       "meta": "Howard Greenberg Gallery · free",
       "place": "Howard Greenberg Gallery, Midtown",
       "boro": "Manhattan",
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "until": "2027-01-27",
       "url": "https://www.howardgreenberg.com/artists/william-klein"
+    },
+    {
+      "cat": "art",
+      "title": "Laia Abril at ICP",
+      "body": "On Rape and Institutional Failure, a documentary photography and research project, on view at the International Center of Photography until Jan 4.",
+      "meta": "ICP · admission",
+      "place": "International Center of Photography, Lower East Side",
+      "boro": "Manhattan",
+      "day": "2026-12-26",
+      "until": "2027-01-04",
+      "url": "https://www.icp.org/exhibitions"
+    },
+    {
+      "cat": "art",
+      "title": "The Photography Triennial: After Dark",
+      "body": "A Museum of the City of New York survey of the city's photographers after sundown, running into spring.",
+      "meta": "Museum of the City of New York · admission",
+      "place": "Museum of the City of New York, East Harlem",
+      "boro": "Manhattan",
+      "day": "2026-12-26",
+      "until": "2027-04-25",
+      "url": "https://www.mcny.org/press-release-after-dark"
     }
   ],
   "facts": [
+    {
+      "c": "Greenpoint history",
+      "t": "Eberhard Faber set up a pencil factory in Greenpoint in the 1800s. The complex stayed in operation until the company moved to Pennsylvania in 1956 and became a city historic district in 2007.",
+      "src": "https://en.wikipedia.org/wiki/Eberhard_Faber_Pencil_Factory"
+    },
     {
       "c": "Greenpoint history",
       "t": "The Greenpoint Avenue Bridge is the sixth bridge at its spot over Newtown Creek. Neziah Bliss built the first drawbridge there in the 1850s. Today it is the J.J. Byrne Memorial Bridge.",
@@ -154,6 +170,7 @@
     "https://bryantpark.org/amenities/bank-of-america-winter-village-at-bryant-park",
     "https://dominopark.com/ice-skating",
     "https://en.wikipedia.org/wiki/Continental_Iron_Works",
+    "https://en.wikipedia.org/wiki/Eberhard_Faber_Pencil_Factory",
     "https://en.wikipedia.org/wiki/Greenpoint_oil_spill",
     "https://en.wikipedia.org/wiki/Passaic-class_monitor",
     "https://events.extrachill.com/events/nye-dj-shannon-elephantglasses-hunnybunny-nishevitha-tee-em-dee-theoretic-ursula-at-jupiter-disco",
