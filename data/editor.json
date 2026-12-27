@@ -1,14 +1,25 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "headline": {
-    "title": "Lightscape at the Botanic Garden",
-    "body": "A walk-through light show among the garden's trees and paths, open through Jan 3. Book a timed ticket before you go.",
-    "meta": "Brooklyn Botanic Garden · ticketed",
-    "day": "2026-12-26",
-    "until": "2027-01-03",
-    "url": "https://www.bbg.org/lightscape"
+    "title": "Skate under the Williamsburg Bridge",
+    "body": "Domino Park's waterfront rink runs through Feb 21 with skyline views. A good low-key Sunday walk from Greenpoint.",
+    "meta": "Domino Park · ticketed, rentals extra",
+    "day": "2026-12-27",
+    "until": "2027-02-21",
+    "url": "https://dominopark.com/ice-skating"
   },
   "picks": [
+    {
+      "title": "Lightscape at the Botanic Garden",
+      "body": "A walk-through light show among the garden's trees and paths, open through Jan 3. Book a timed ticket first.",
+      "meta": "Brooklyn Botanic Garden · ticketed",
+      "day": "2026-12-27",
+      "until": "2027-01-03",
+      "url": "https://www.bbg.org/lightscape",
+      "cat": "holiday",
+      "place": "Brooklyn Botanic Garden, Prospect Heights",
+      "boro": "Brooklyn"
+    },
     {
       "cat": "holiday",
       "title": "Dyker Heights Christmas lights",
@@ -16,7 +27,7 @@
       "meta": "Dyker Heights · free",
       "place": "Dyker Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-26",
+      "day": "2026-12-27",
       "until": "2026-12-31",
       "url": "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/"
     },
@@ -27,7 +38,7 @@
       "meta": "Nitehawk Williamsburg · $15 to $18",
       "place": "Nitehawk Cinema, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-26",
+      "day": "2026-12-27",
       "until": "2026-12-31",
       "url": "https://nitehawkcinema.com/williamsburg/film-series/holiday-spectacular"
     },
@@ -38,7 +49,7 @@
       "meta": "Metrograph · tickets limited",
       "place": "Metrograph, Lower East Side",
       "boro": "Manhattan",
-      "day": "2026-12-26",
+      "day": "2026-12-27",
       "until": "2027-01-09",
       "url": "https://metrograph.com/holidays-at-metrograph/"
     },
@@ -49,20 +60,9 @@
       "meta": "Brooklyn Children's Museum · ticketed",
       "place": "Brooklyn Children's Museum, Crown Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-26",
+      "day": "2026-12-27",
       "until": "2026-12-30",
       "url": "https://www.nyctourism.com/events/kwanzaa-at-brooklyn-childrens-museum"
-    },
-    {
-      "cat": "city",
-      "title": "SKATE at Domino Park",
-      "body": "The waterfront rink under the Williamsburg Bridge is in its third season, open Nov 9 through Feb 21 with skyline views.",
-      "meta": "Domino Park · ticketed, rentals extra",
-      "place": "Domino Park, Williamsburg",
-      "boro": "Brooklyn",
-      "day": "2026-12-26",
-      "until": "2027-02-21",
-      "url": "https://dominopark.com/ice-skating"
     },
     {
       "cat": "art",
@@ -71,7 +71,7 @@
       "meta": "Brooklyn Museum · admission",
       "place": "Brooklyn Museum, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-26",
+      "day": "2026-12-27",
       "until": "2027-01-31",
       "url": "https://brooklynmuseum.org/exhibitions"
     },
@@ -102,26 +102,28 @@
       "url": "https://ma.to/event/new-years-party-animals-2026-2027-31-dec-2026"
     },
     {
-      "cat": "art",
-      "title": "William Klein centennial at Howard Greenberg",
-      "body": "Klein + Vintage + Fashion marks the photographer's 100th birthday with vintage prints from his Vogue years and beyond.",
-      "meta": "Howard Greenberg Gallery · free",
-      "place": "Howard Greenberg Gallery, Midtown",
-      "boro": "Manhattan",
-      "day": "2026-12-26",
-      "until": "2027-01-27",
-      "url": "https://www.howardgreenberg.com/artists/william-klein"
+      "cat": "holiday",
+      "title": "Prospect Park New Year's Eve fireworks",
+      "body": "Free live music at Grand Army Plaza from 10 PM, then fireworks at midnight. Weather permitting.",
+      "meta": "Prospect Park · free",
+      "place": "Grand Army Plaza, Prospect Park",
+      "boro": "Brooklyn",
+      "day": "2026-12-31",
+      "time24": "22:00",
+      "timeText": "10:00 PM",
+      "until": "2026-12-31",
+      "url": "https://www.prospectpark.org/new-years-eve-fireworks-in-prospect-park/"
     },
     {
-      "cat": "art",
-      "title": "The Photography Triennial: After Dark",
-      "body": "A Museum of the City of New York survey of the city's photographers after sundown, running into spring.",
-      "meta": "Museum of the City of New York · admission",
-      "place": "Museum of the City of New York, East Harlem",
-      "boro": "Manhattan",
-      "day": "2026-12-26",
-      "until": "2027-04-25",
-      "url": "https://www.mcny.org/press-release-after-dark"
+      "cat": "music",
+      "title": "&ME solo on New Year's Eve",
+      "body": "His first New York solo show outside Keinemusik, in a glass-walled waterfront space at the Navy Yard.",
+      "meta": "Duggal Greenhouse · ticketed",
+      "place": "Duggal Greenhouse, Brooklyn Navy Yard",
+      "boro": "Brooklyn",
+      "day": "2026-12-31",
+      "until": "2026-12-31",
+      "url": "https://secretnyc.co/best-nyc-new-years-eve-parties-2027/"
     }
   ],
   "facts": [
@@ -137,12 +139,6 @@
     }
   ],
   "countdowns": [
-    {
-      "date": "2026-12-26",
-      "title": "Kwanzaa festival begins in Brooklyn",
-      "body": "Brooklyn Children's Museum hosts its annual Kwanzaa celebration Dec 26 to 30.",
-      "url": "https://www.nyctourism.com/events/kwanzaa-at-brooklyn-childrens-museum"
-    },
     {
       "date": "2026-12-31",
       "title": "New Year's Eve in Times Square",
@@ -182,6 +178,7 @@
     "https://queensmuseum.org/",
     "https://secretnyc.co/?p=416029",
     "https://secretnyc.co/?p=416052",
+    "https://secretnyc.co/best-nyc-new-years-eve-parties-2027/",
     "https://secretnyc.co/best-things-to-do-nyc-december-2026/",
     "https://secretnyc.co/brooklyn-music-hall-of-williamsburg-closing-after-2026/",
     "https://secretnyc.co/bryant-park-winter-village-opening-tree-lighting-2026/",
@@ -243,6 +240,7 @@
     "https://www.thecraftmap.com/fair/brooklyn-pop-up-x-red-hook-holiday-market-sat-1212-sun-1213-brooklyn-ny",
     "https://www.ticketnews.com/2026/10/lcd-soundsystem-brooklyn-tickets-on-sale-at-brooklyn-steel/",
     "https://www.timeout.com/newyork/news/new-yorks-most-iconic-brewery-is-shuttering-its-doors-after-30-years-this-monthbut-its-not-goodbye-forever-081426",
+    "https://www.timeout.com/time-out-market-new-york/nightlife/ring-in-2027-at-time-out-market-dumbo",
     "https://www.timessquarenyc.org/nye/nye-live",
     "https://www.wikipedia.com/wiki/Greenpoint,_NY"
   ]
