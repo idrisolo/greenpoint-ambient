@@ -1,19 +1,31 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "headline": {
-    "title": "Skate under the Williamsburg Bridge",
-    "body": "Domino Park's waterfront rink runs through Feb 21 with skyline views. A good low-key Sunday walk from Greenpoint.",
-    "meta": "Domino Park · ticketed, rentals extra",
-    "day": "2026-12-27",
-    "until": "2027-02-21",
-    "url": "https://dominopark.com/ice-skating"
+    "title": "Holiday Train Show after dark",
+    "body": "NYBG's Conservatory stays open until 8 PM tonight with the model landmarks lit up and live music. Included with the All-Garden Pass.",
+    "meta": "New York Botanical Garden · ticketed",
+    "day": "2026-12-28",
+    "timeText": "Until 8:00 PM",
+    "until": "2027-01-10",
+    "url": "https://www.nyctourism.com/events/new-york-botanical-garden-holiday-train-show1"
   },
   "picks": [
+    {
+      "cat": "holiday",
+      "title": "Skate at Domino Park",
+      "body": "A waterfront rink under the Williamsburg Bridge with skyline views, open through Feb 21. An easy walk from Greenpoint.",
+      "meta": "Domino Park · ticketed, rentals extra",
+      "place": "Domino Park, Williamsburg",
+      "boro": "Brooklyn",
+      "day": "2026-12-28",
+      "until": "2027-02-21",
+      "url": "https://dominopark.com/ice-skating"
+    },
     {
       "title": "Lightscape at the Botanic Garden",
       "body": "A walk-through light show among the garden's trees and paths, open through Jan 3. Book a timed ticket first.",
       "meta": "Brooklyn Botanic Garden · ticketed",
-      "day": "2026-12-27",
+      "day": "2026-12-28",
       "until": "2027-01-03",
       "url": "https://www.bbg.org/lightscape",
       "cat": "holiday",
@@ -27,42 +39,42 @@
       "meta": "Dyker Heights · free",
       "place": "Dyker Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-27",
+      "day": "2026-12-28",
       "until": "2026-12-31",
       "url": "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/"
     },
     {
       "cat": "film",
       "title": "Nitehawk Holiday Show Spectacular",
-      "body": "Dinner-and-a-movie holiday classics in Williamsburg. It's a Wonderful Life screens Dec 26 at 11 AM; see site for the full schedule.",
+      "body": "Dinner-and-a-movie holiday classics in Williamsburg through Dec 31. See the site for the full schedule and times.",
       "meta": "Nitehawk Williamsburg · $15 to $18",
       "place": "Nitehawk Cinema, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-27",
+      "day": "2026-12-28",
       "until": "2026-12-31",
       "url": "https://nitehawkcinema.com/williamsburg/film-series/holiday-spectacular"
     },
     {
       "cat": "film",
       "title": "The Holidays at Metrograph",
-      "body": "35mm classics through Jan 9. Black Narcissus has more shows Dec 26 and 27; check the site for times.",
+      "body": "35mm holiday classics on the Lower East Side through Jan 9. Check the site for showtimes and tickets.",
       "meta": "Metrograph · tickets limited",
       "place": "Metrograph, Lower East Side",
       "boro": "Manhattan",
-      "day": "2026-12-27",
+      "day": "2026-12-28",
       "until": "2027-01-09",
       "url": "https://metrograph.com/holidays-at-metrograph/"
     },
     {
-      "cat": "holiday",
-      "title": "Celebrate Kwanzaa at Brooklyn Children's Museum",
-      "body": "A five-day festival of music, art and dance, opening the day after Christmas with the Asase Yaa Cultural Arts Foundation.",
-      "meta": "Brooklyn Children's Museum · ticketed",
-      "place": "Brooklyn Children's Museum, Crown Heights",
-      "boro": "Brooklyn",
-      "day": "2026-12-27",
-      "until": "2026-12-30",
-      "url": "https://www.nyctourism.com/events/kwanzaa-at-brooklyn-childrens-museum"
+      "cat": "art",
+      "title": "New York Now: After Dark",
+      "body": "The Museum of the City of New York's photography triennial, 33 artists on what nightfall means to New Yorkers.",
+      "meta": "MCNY · admission",
+      "place": "Museum of the City of New York, East Harlem",
+      "boro": "Manhattan",
+      "day": "2026-12-28",
+      "until": "2027-04-25",
+      "url": "https://www.mcny.org/exhibitions/photography"
     },
     {
       "cat": "art",
@@ -71,7 +83,7 @@
       "meta": "Brooklyn Museum · admission",
       "place": "Brooklyn Museum, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-27",
+      "day": "2026-12-28",
       "until": "2027-01-31",
       "url": "https://brooklynmuseum.org/exhibitions"
     },
@@ -113,29 +125,13 @@
       "timeText": "10:00 PM",
       "until": "2026-12-31",
       "url": "https://www.prospectpark.org/new-years-eve-fireworks-in-prospect-park/"
-    },
-    {
-      "cat": "music",
-      "title": "&ME solo on New Year's Eve",
-      "body": "His first New York solo show outside Keinemusik, in a glass-walled waterfront space at the Navy Yard.",
-      "meta": "Duggal Greenhouse · ticketed",
-      "place": "Duggal Greenhouse, Brooklyn Navy Yard",
-      "boro": "Brooklyn",
-      "day": "2026-12-31",
-      "until": "2026-12-31",
-      "url": "https://secretnyc.co/best-nyc-new-years-eve-parties-2027/"
     }
   ],
   "facts": [
     {
       "c": "Greenpoint history",
-      "t": "Eberhard Faber set up a pencil factory in Greenpoint in the 1800s. The complex stayed in operation until the company moved to Pennsylvania in 1956 and became a city historic district in 2007.",
-      "src": "https://en.wikipedia.org/wiki/Eberhard_Faber_Pencil_Factory"
-    },
-    {
-      "c": "Greenpoint history",
-      "t": "The Greenpoint Avenue Bridge is the sixth bridge at its spot over Newtown Creek. Neziah Bliss built the first drawbridge there in the 1850s. Today it is the J.J. Byrne Memorial Bridge.",
-      "src": "https://wikipedia.com/wiki/J.J._Byrne_Bridge"
+      "t": "The USS Monitor was launched in Greenpoint on Jan 30, 1862. Parts came from nine contractors working in at least seven cities, then were assembled at the Continental Iron Works yard.",
+      "src": "https://www.monitor.noaa.gov/150th/construction.html"
     }
   ],
   "countdowns": [
@@ -144,6 +140,18 @@
       "title": "New Year's Eve in Times Square",
       "body": "The ball drop closes out 2026. Check the official site for details.",
       "url": "https://www.timessquarenyc.org/nye/nye-live"
+    },
+    {
+      "date": "2027-01-03",
+      "title": "Lightscape ends",
+      "body": "Last day for the Brooklyn Botanic Garden's light trail. Timed tickets only.",
+      "url": "https://www.bbg.org/lightscape"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "Holiday Train Show closes",
+      "body": "Last day of NYBG's model-train show in the Bronx.",
+      "url": "https://www.nybg.org/"
     }
   ],
   "sources": [
@@ -220,11 +228,13 @@
     "https://www.icp.org/exhibitions",
     "https://www.jambase.com/article/music-hall-williamsburg-brooklyn-close-2026",
     "https://www.jambase.com/concerts/us/new-york/concerts-in-brooklyn",
+    "https://www.mcny.org/exhibitions/photography",
     "https://www.mcny.org/node/8177",
     "https://www.mcny.org/press-release-after-dark",
     "https://www.meer.com/en/115547-klein-plus-vintage-plus-fashion",
     "https://www.monitor.noaa.gov/150th/construction.html",
     "https://www.nybg.org/",
+    "https://www.nybg.org/whats-on/month-view/by-month/2026-01",
     "https://www.nycforfree.co/events/nyc-holiday-nostalgia-rides-2026",
     "https://www.nycforfree.co/events/shop-small-greenpoint-fall-crawl",
     "https://www.nycforfree.co/events/the-100th-macys-thanksgiving-day-parade",
