@@ -1,13 +1,12 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "headline": {
-    "title": "Holiday Train Show after dark",
-    "body": "NYBG's Conservatory stays open until 8 PM tonight with the model landmarks lit up and live music. Included with the All-Garden Pass.",
-    "meta": "New York Botanical Garden · ticketed",
-    "day": "2026-12-28",
-    "timeText": "Until 8:00 PM",
-    "until": "2027-01-10",
-    "url": "https://www.nyctourism.com/events/new-york-botanical-garden-holiday-train-show1"
+    "title": "Lightscape at the Botanic Garden",
+    "body": "A walk-through light show among the garden's trees and paths, open through Jan 3. Book a timed ticket first.",
+    "meta": "Brooklyn Botanic Garden · ticketed",
+    "day": "2026-12-29",
+    "until": "2027-01-03",
+    "url": "https://www.bbg.org/lightscape"
   },
   "picks": [
     {
@@ -17,20 +16,9 @@
       "meta": "Domino Park · ticketed, rentals extra",
       "place": "Domino Park, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-28",
+      "day": "2026-12-29",
       "until": "2027-02-21",
       "url": "https://dominopark.com/ice-skating"
-    },
-    {
-      "title": "Lightscape at the Botanic Garden",
-      "body": "A walk-through light show among the garden's trees and paths, open through Jan 3. Book a timed ticket first.",
-      "meta": "Brooklyn Botanic Garden · ticketed",
-      "day": "2026-12-28",
-      "until": "2027-01-03",
-      "url": "https://www.bbg.org/lightscape",
-      "cat": "holiday",
-      "place": "Brooklyn Botanic Garden, Prospect Heights",
-      "boro": "Brooklyn"
     },
     {
       "cat": "holiday",
@@ -39,7 +27,7 @@
       "meta": "Dyker Heights · free",
       "place": "Dyker Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-28",
+      "day": "2026-12-29",
       "until": "2026-12-31",
       "url": "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/"
     },
@@ -50,7 +38,7 @@
       "meta": "Nitehawk Williamsburg · $15 to $18",
       "place": "Nitehawk Cinema, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-28",
+      "day": "2026-12-29",
       "until": "2026-12-31",
       "url": "https://nitehawkcinema.com/williamsburg/film-series/holiday-spectacular"
     },
@@ -61,7 +49,7 @@
       "meta": "Metrograph · tickets limited",
       "place": "Metrograph, Lower East Side",
       "boro": "Manhattan",
-      "day": "2026-12-28",
+      "day": "2026-12-29",
       "until": "2027-01-09",
       "url": "https://metrograph.com/holidays-at-metrograph/"
     },
@@ -72,7 +60,7 @@
       "meta": "MCNY · admission",
       "place": "Museum of the City of New York, East Harlem",
       "boro": "Manhattan",
-      "day": "2026-12-28",
+      "day": "2026-12-29",
       "until": "2027-04-25",
       "url": "https://www.mcny.org/exhibitions/photography"
     },
@@ -83,7 +71,7 @@
       "meta": "Brooklyn Museum · admission",
       "place": "Brooklyn Museum, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-28",
+      "day": "2026-12-29",
       "until": "2027-01-31",
       "url": "https://brooklynmuseum.org/exhibitions"
     },
@@ -125,6 +113,17 @@
       "timeText": "10:00 PM",
       "until": "2026-12-31",
       "url": "https://www.prospectpark.org/new-years-eve-fireworks-in-prospect-park/"
+    },
+    {
+      "cat": "film",
+      "title": "MoMA Film Preservation Festival",
+      "body": "The 23rd To Save and Project opens Jan 7: restored films from archives, studios and labels, plus early Biograph shorts.",
+      "meta": "MoMA · ticketed",
+      "place": "MoMA, Midtown",
+      "boro": "Manhattan",
+      "day": "2027-01-07",
+      "until": "2027-01-31",
+      "url": "https://www.moma.org/calendar/film/5967"
     }
   ],
   "facts": [
@@ -232,6 +231,7 @@
     "https://www.mcny.org/node/8177",
     "https://www.mcny.org/press-release-after-dark",
     "https://www.meer.com/en/115547-klein-plus-vintage-plus-fashion",
+    "https://www.moma.org/calendar/film/5967",
     "https://www.monitor.noaa.gov/150th/construction.html",
     "https://www.nybg.org/",
     "https://www.nybg.org/whats-on/month-view/by-month/2026-01",
