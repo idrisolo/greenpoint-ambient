@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "headline": {
     "title": "Lightscape at the Botanic Garden",
     "body": "A walk-through light show among the garden's trees and paths, open through Jan 3. Book a timed ticket first.",
     "meta": "Brooklyn Botanic Garden · ticketed",
-    "day": "2026-12-29",
+    "day": "2026-12-30",
     "until": "2027-01-03",
     "url": "https://www.bbg.org/lightscape"
   },
@@ -16,7 +16,7 @@
       "meta": "Domino Park · ticketed, rentals extra",
       "place": "Domino Park, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-29",
+      "day": "2026-12-30",
       "until": "2027-02-21",
       "url": "https://dominopark.com/ice-skating"
     },
@@ -27,7 +27,7 @@
       "meta": "Dyker Heights · free",
       "place": "Dyker Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-29",
+      "day": "2026-12-30",
       "until": "2026-12-31",
       "url": "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/"
     },
@@ -38,20 +38,20 @@
       "meta": "Nitehawk Williamsburg · $15 to $18",
       "place": "Nitehawk Cinema, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-29",
+      "day": "2026-12-30",
       "until": "2026-12-31",
       "url": "https://nitehawkcinema.com/williamsburg/film-series/holiday-spectacular"
     },
     {
       "cat": "film",
-      "title": "The Holidays at Metrograph",
-      "body": "35mm holiday classics on the Lower East Side through Jan 9. Check the site for showtimes and tickets.",
-      "meta": "Metrograph · tickets limited",
-      "place": "Metrograph, Lower East Side",
-      "boro": "Manhattan",
-      "day": "2026-12-29",
-      "until": "2027-01-09",
-      "url": "https://metrograph.com/holidays-at-metrograph/"
+      "title": "Curators' Choice at Moving Image",
+      "body": "The Museum of the Moving Image's annual series of favorite 2026 films runs Jan 6 to Feb 20 in Astoria. Check the site for the schedule.",
+      "meta": "Museum of the Moving Image · ticketed",
+      "place": "Museum of the Moving Image, Astoria",
+      "boro": "Queens",
+      "day": "2027-01-06",
+      "until": "2027-02-20",
+      "url": "https://movingimage.org/series/curatorschoice2026"
     },
     {
       "cat": "art",
@@ -60,7 +60,7 @@
       "meta": "MCNY · admission",
       "place": "Museum of the City of New York, East Harlem",
       "boro": "Manhattan",
-      "day": "2026-12-29",
+      "day": "2026-12-30",
       "until": "2027-04-25",
       "url": "https://www.mcny.org/exhibitions/photography"
     },
@@ -71,7 +71,7 @@
       "meta": "Brooklyn Museum · admission",
       "place": "Brooklyn Museum, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-29",
+      "day": "2026-12-30",
       "until": "2027-01-31",
       "url": "https://brooklynmuseum.org/exhibitions"
     },
@@ -225,6 +225,7 @@
     "https://www.hebcal.com/holidays/chanukah-2026",
     "https://www.howardgreenberg.com/artists/william-klein",
     "https://www.icp.org/exhibitions",
+    "https://www.iloveny.com/thebeat/post/momi-announces-its-annual-curators-choice-series-featuring-favorite-2026-films/",
     "https://www.jambase.com/article/music-hall-williamsburg-brooklyn-close-2026",
     "https://www.jambase.com/concerts/us/new-york/concerts-in-brooklyn",
     "https://www.mcny.org/exhibitions/photography",
