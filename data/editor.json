@@ -1,12 +1,13 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "headline": {
-    "title": "Lightscape at the Botanic Garden",
-    "body": "A walk-through light show among the garden's trees and paths, open through Jan 3. Book a timed ticket first.",
-    "meta": "Brooklyn Botanic Garden · ticketed",
-    "day": "2026-12-30",
-    "until": "2027-01-03",
-    "url": "https://www.bbg.org/lightscape"
+    "title": "NYE at Jupiter Disco, Williamsburg",
+    "body": "Seven DJs on Flushing Ave tonight, 7 PM to 4 AM, with DJ Shannon, Elephantglasses, Ursula and more. Walkable from the L or G.",
+    "meta": "Jupiter Disco · ticketed",
+    "day": "2026-12-31",
+    "timeText": "7:00 PM",
+    "until": "2026-12-31",
+    "url": "https://events.extrachill.com/events/nye-dj-shannon-elephantglasses-hunnybunny-nishevitha-tee-em-dee-theoretic-ursula-at-jupiter-disco"
   },
   "picks": [
     {
@@ -22,25 +23,62 @@
     },
     {
       "cat": "holiday",
-      "title": "Dyker Heights Christmas lights",
-      "body": "Brooklyn's over-the-top house displays, best on 83rd to 86th Streets between 11th and 13th Avenues. Bundle up.",
-      "meta": "Dyker Heights · free",
-      "place": "Dyker Heights",
-      "boro": "Brooklyn",
-      "day": "2026-12-30",
-      "until": "2026-12-31",
-      "url": "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/"
+      "title": "Winter Lantern Festival in Queens",
+      "body": "Giant illuminated lantern displays at the Queens County Farm Museum, running through Jan 3. Timed tickets recommended.",
+      "meta": "Queens County Farm Museum · ticketed",
+      "place": "Queens County Farm Museum, Floral Park",
+      "boro": "Queens",
+      "day": "2026-12-31",
+      "until": "2027-01-03",
+      "url": "https://secretnyc.co/winter-lantern-festival-queens-county-farm-museum/"
     },
     {
-      "cat": "film",
-      "title": "Nitehawk Holiday Show Spectacular",
-      "body": "Dinner-and-a-movie holiday classics in Williamsburg through Dec 31. See the site for the full schedule and times.",
-      "meta": "Nitehawk Williamsburg · $15 to $18",
-      "place": "Nitehawk Cinema, Williamsburg",
+      "cat": "holiday",
+      "title": "Lightscape at the Botanic Garden",
+      "body": "A walk-through light show among the garden trees, open through Jan 3. Book a timed ticket first.",
+      "meta": "Brooklyn Botanic Garden · ticketed",
+      "place": "Brooklyn Botanic Garden, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
+      "until": "2027-01-03",
+      "url": "https://www.bbg.org/lightscape"
+    },
+    {
+      "cat": "music",
+      "title": "Public Records New Year's Eve",
+      "body": "A 10-hour overnight party of deep, rolling grooves with Cinthie, Jeremy Sylvester, Fred P and Kim Ann Foxman. Doors at 9 PM.",
+      "meta": "Public Records · ticketed",
+      "place": "Public Records, Gowanus",
+      "boro": "Brooklyn",
+      "day": "2026-12-31",
+      "time24": "21:00",
+      "timeText": "9:00 PM",
       "until": "2026-12-31",
-      "url": "https://nitehawkcinema.com/williamsburg/film-series/holiday-spectacular"
+      "url": "https://ma.to/event/new-years-party-animals-2026-2027-31-dec-2026"
+    },
+    {
+      "cat": "holiday",
+      "title": "Prospect Park New Year's Eve fireworks",
+      "body": "Free live music at Grand Army Plaza from 10 PM, then fireworks at midnight. Weather permitting.",
+      "meta": "Prospect Park · free",
+      "place": "Grand Army Plaza, Prospect Park",
+      "boro": "Brooklyn",
+      "day": "2026-12-31",
+      "time24": "22:00",
+      "timeText": "10:00 PM",
+      "until": "2026-12-31",
+      "url": "https://www.prospectpark.org/new-years-eve-fireworks-in-prospect-park/"
+    },
+    {
+      "cat": "holiday",
+      "title": "Coney Island Polar Bear Plunge",
+      "body": "The New Year's Day swim into the Atlantic at Stillwell Avenue. Free to watch. Check the club site for the start time.",
+      "meta": "Coney Island Beach · free",
+      "place": "Coney Island Beach, Coney Island",
+      "boro": "Brooklyn",
+      "day": "2027-01-01",
+      "until": "2027-01-01",
+      "url": "https://www.nyctourism.com/events/coney-island-polar-bear-club-new-years-day-swim"
     },
     {
       "cat": "film",
@@ -76,70 +114,25 @@
       "url": "https://brooklynmuseum.org/exhibitions"
     },
     {
-      "cat": "music",
-      "title": "NYE at Jupiter Disco",
-      "body": "A seven-DJ New Year's Eve night on Flushing Ave with DJ Shannon, Elephantglasses, HunnyBunny, Nishevitha, TEE EM DEE, theoretic and Ursula.",
-      "meta": "Jupiter Disco · ticketed, 7 PM to 4 AM",
-      "place": "Jupiter Disco, Williamsburg",
-      "boro": "Brooklyn",
-      "day": "2026-12-31",
-      "time24": "19:00",
-      "timeText": "7:00 PM",
-      "until": "2026-12-31",
-      "url": "https://events.extrachill.com/events/nye-dj-shannon-elephantglasses-hunnybunny-nishevitha-tee-em-dee-theoretic-ursula-at-jupiter-disco"
-    },
-    {
-      "cat": "music",
-      "title": "Public Records New Year's Eve",
-      "body": "A 10-hour overnight party of deep, rolling grooves with Cinthie, Jeremy Sylvester, Fred P and Kim Ann Foxman. Doors at 9 PM.",
-      "meta": "Public Records · ticketed",
-      "place": "Public Records, Gowanus",
-      "boro": "Brooklyn",
-      "day": "2026-12-31",
-      "time24": "21:00",
-      "timeText": "9:00 PM",
-      "until": "2026-12-31",
-      "url": "https://ma.to/event/new-years-party-animals-2026-2027-31-dec-2026"
-    },
-    {
-      "cat": "holiday",
-      "title": "Prospect Park New Year's Eve fireworks",
-      "body": "Free live music at Grand Army Plaza from 10 PM, then fireworks at midnight. Weather permitting.",
-      "meta": "Prospect Park · free",
-      "place": "Grand Army Plaza, Prospect Park",
-      "boro": "Brooklyn",
-      "day": "2026-12-31",
-      "time24": "22:00",
-      "timeText": "10:00 PM",
-      "until": "2026-12-31",
-      "url": "https://www.prospectpark.org/new-years-eve-fireworks-in-prospect-park/"
-    },
-    {
-      "cat": "film",
-      "title": "MoMA Film Preservation Festival",
-      "body": "The 23rd To Save and Project opens Jan 7: restored films from archives, studios and labels, plus early Biograph shorts.",
-      "meta": "MoMA · ticketed",
-      "place": "MoMA, Midtown",
+      "cat": "art",
+      "title": "Japanese Women Photographers at ICP",
+      "body": "Aperture's survey of Japanese women photographers from the 1950s to now, in its first US showing. Closes Jan 11.",
+      "meta": "ICP · admission",
+      "place": "ICP, Lower East Side",
       "boro": "Manhattan",
-      "day": "2027-01-07",
-      "until": "2027-01-31",
-      "url": "https://www.moma.org/calendar/film/5967"
+      "day": "2026-12-31",
+      "until": "2027-01-11",
+      "url": "https://aperture.org/exhibitions/im-so-happy-you-are-here-japanese-women-photographers-from-the-1950s-to-now-icp-new-york/"
     }
   ],
   "facts": [
     {
       "c": "Greenpoint history",
-      "t": "The USS Monitor was launched in Greenpoint on Jan 30, 1862. Parts came from nine contractors working in at least seven cities, then were assembled at the Continental Iron Works yard.",
-      "src": "https://www.monitor.noaa.gov/150th/construction.html"
+      "t": "The Eberhard Faber pencil complex took up two city blocks in Greenpoint and employed hundreds, many of them women. The factory closed in 1956 and was landmarked in 2007.",
+      "src": "https://greenpointers.com/2017/10/26/pencil-factory-landmarked-10-years-ago-month/"
     }
   ],
   "countdowns": [
-    {
-      "date": "2026-12-31",
-      "title": "New Year's Eve in Times Square",
-      "body": "The ball drop closes out 2026. Check the official site for details.",
-      "url": "https://www.timessquarenyc.org/nye/nye-live"
-    },
     {
       "date": "2027-01-03",
       "title": "Lightscape ends",
@@ -151,16 +144,24 @@
       "title": "Holiday Train Show closes",
       "body": "Last day of NYBG's model-train show in the Bronx.",
       "url": "https://www.nybg.org/"
+    },
+    {
+      "date": "2027-01-17",
+      "title": "Winter Jazzfest at Good Room",
+      "body": "Collective Resonance with Irreversible Entanglements at Good Room, Greenpoint. Doors 7 PM.",
+      "url": "https://donyc.com/events/2027/1/17/collective-resonance-featuring-bda-w-toribio-bring-dat-jazz-orchestra-irreversible-entanglements-blacks-myths-and-more-tickets"
     }
   ],
   "sources": [
     "https://airmail.news/arts-intel/events/the-holidays-at-metrograph",
     "https://anthologyfilmarchives.org/",
+    "https://aperture.org/exhibitions/im-so-happy-you-are-here-japanese-women-photographers-from-the-1950s-to-now-icp-new-york/",
     "https://brooklynmuseum.org/exhibitions",
     "https://brooklynmuseum.org/exhibitions/iris-van-herpen",
     "https://brownstoner.com/brooklyn-life/brooklyn-holiday-markets-2026/",
     "https://bryantpark.org/amenities/bank-of-america-winter-village-at-bryant-park",
     "https://dominopark.com/ice-skating",
+    "https://donyc.com/events/2027/1/17/collective-resonance-featuring-bda-w-toribio-bring-dat-jazz-orchestra-irreversible-entanglements-blacks-myths-and-more-tickets",
     "https://en.wikipedia.org/wiki/Continental_Iron_Works",
     "https://en.wikipedia.org/wiki/Eberhard_Faber_Pencil_Factory",
     "https://en.wikipedia.org/wiki/Greenpoint_oil_spill",
@@ -168,6 +169,8 @@
     "https://events.extrachill.com/events/nye-dj-shannon-elephantglasses-hunnybunny-nishevitha-tee-em-dee-theoretic-ursula-at-jupiter-disco",
     "https://filmforum.org/",
     "https://filmforum.org/film/luchino-viscontis-linnocente",
+    "https://findarace.com/us/events/coney-island-new-years-day-polar-bear-plunge",
+    "https://greenpointers.com/2017/10/26/pencil-factory-landmarked-10-years-ago-month/",
     "https://greenpointers.com/2025/12/19/greenpoint-this-week-zohran-visits-the-library-music-hall-of-williamsburg-closing-and-more",
     "https://greenpointers.com/2026/11/25/less-scrolling-more-strolling-the-greenpointers-analog-holiday-market-is-coming-december-6/",
     "https://greenpointers.com/2026/12/02/stop-by-a-holiday-market-hear-live-music-and-more-whats-happening-greenpoint-12-3-9/",
@@ -239,6 +242,7 @@
     "https://www.nycforfree.co/events/nyc-holiday-nostalgia-rides-2026",
     "https://www.nycforfree.co/events/shop-small-greenpoint-fall-crawl",
     "https://www.nycforfree.co/events/the-100th-macys-thanksgiving-day-parade",
+    "https://www.nyctourism.com/events/coney-island-polar-bear-club-new-years-day-swim",
     "https://www.nyctourism.com/events/kwanzaa-at-brooklyn-childrens-museum",
     "https://www.nyctourism.com/events/new-york-botanical-garden-holiday-train-show1",
     "https://www.prospectpark.org/new-years-eve-fireworks-in-prospect-park/",
