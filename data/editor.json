@@ -16,7 +16,7 @@
       "meta": "Domino Park · ticketed, rentals extra",
       "place": "Domino Park, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2026-12-30",
+      "day": "2027-01-01",
       "until": "2027-02-21",
       "url": "https://dominopark.com/ice-skating"
     },
@@ -27,7 +27,7 @@
       "meta": "Queens County Farm Museum · ticketed",
       "place": "Queens County Farm Museum, Floral Park",
       "boro": "Queens",
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "until": "2027-01-03",
       "url": "https://secretnyc.co/winter-lantern-festival-queens-county-farm-museum/"
     },
@@ -38,22 +38,9 @@
       "meta": "Brooklyn Botanic Garden · ticketed",
       "place": "Brooklyn Botanic Garden, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "until": "2027-01-03",
       "url": "https://www.bbg.org/lightscape"
-    },
-    {
-      "cat": "music",
-      "title": "Public Records New Year's Eve",
-      "body": "A 10-hour overnight party of deep, rolling grooves with Cinthie, Jeremy Sylvester, Fred P and Kim Ann Foxman. Doors at 9 PM.",
-      "meta": "Public Records · ticketed",
-      "place": "Public Records, Gowanus",
-      "boro": "Brooklyn",
-      "day": "2026-12-31",
-      "time24": "21:00",
-      "timeText": "9:00 PM",
-      "until": "2026-12-31",
-      "url": "https://ma.to/event/new-years-party-animals-2026-2027-31-dec-2026"
     },
     {
       "cat": "film",
@@ -73,7 +60,7 @@
       "meta": "MCNY · admission",
       "place": "Museum of the City of New York, East Harlem",
       "boro": "Manhattan",
-      "day": "2026-12-30",
+      "day": "2027-01-01",
       "until": "2027-04-25",
       "url": "https://www.mcny.org/exhibitions/photography"
     },
@@ -84,7 +71,7 @@
       "meta": "Brooklyn Museum · admission",
       "place": "Brooklyn Museum, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2026-12-30",
+      "day": "2027-01-01",
       "until": "2027-01-31",
       "url": "https://brooklynmuseum.org/exhibitions"
     },
@@ -95,7 +82,7 @@
       "meta": "ICP · admission",
       "place": "ICP, Lower East Side",
       "boro": "Manhattan",
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "until": "2027-01-11",
       "url": "https://aperture.org/exhibitions/im-so-happy-you-are-here-japanese-women-photographers-from-the-1950s-to-now-icp-new-york/"
     },
