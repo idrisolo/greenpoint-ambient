@@ -1,13 +1,12 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "headline": {
-    "title": "NYE at Jupiter Disco, Williamsburg",
-    "body": "Seven DJs on Flushing Ave tonight, 7 PM to 4 AM, with DJ Shannon, Elephantglasses, Ursula and more. Walkable from the L or G.",
-    "meta": "Jupiter Disco · ticketed",
-    "day": "2026-12-31",
-    "timeText": "7:00 PM",
-    "until": "2026-12-31",
-    "url": "https://events.extrachill.com/events/nye-dj-shannon-elephantglasses-hunnybunny-nishevitha-tee-em-dee-theoretic-ursula-at-jupiter-disco"
+    "title": "Polar Bear Plunge at Coney Island",
+    "body": "Thousands run into the Atlantic at Stillwell Avenue to start the year. Free to watch, and it usually runs late morning. Bring a warm coat.",
+    "meta": "Coney Island Beach · free",
+    "day": "2027-01-01",
+    "until": "2027-01-01",
+    "url": "https://www.nyctourism.com/events/coney-island-polar-bear-club-new-years-day-swim"
   },
   "picks": [
     {
@@ -57,30 +56,6 @@
       "url": "https://ma.to/event/new-years-party-animals-2026-2027-31-dec-2026"
     },
     {
-      "cat": "holiday",
-      "title": "Prospect Park New Year's Eve fireworks",
-      "body": "Free live music at Grand Army Plaza from 10 PM, then fireworks at midnight. Weather permitting.",
-      "meta": "Prospect Park · free",
-      "place": "Grand Army Plaza, Prospect Park",
-      "boro": "Brooklyn",
-      "day": "2026-12-31",
-      "time24": "22:00",
-      "timeText": "10:00 PM",
-      "until": "2026-12-31",
-      "url": "https://www.prospectpark.org/new-years-eve-fireworks-in-prospect-park/"
-    },
-    {
-      "cat": "holiday",
-      "title": "Coney Island Polar Bear Plunge",
-      "body": "The New Year's Day swim into the Atlantic at Stillwell Avenue. Free to watch. Check the club site for the start time.",
-      "meta": "Coney Island Beach · free",
-      "place": "Coney Island Beach, Coney Island",
-      "boro": "Brooklyn",
-      "day": "2027-01-01",
-      "until": "2027-01-01",
-      "url": "https://www.nyctourism.com/events/coney-island-polar-bear-club-new-years-day-swim"
-    },
-    {
       "cat": "film",
       "title": "Curators' Choice at Moving Image",
       "body": "The Museum of the Moving Image's annual series of favorite 2026 films runs Jan 6 to Feb 20 in Astoria. Check the site for the schedule.",
@@ -123,6 +98,28 @@
       "day": "2026-12-31",
       "until": "2027-01-11",
       "url": "https://aperture.org/exhibitions/im-so-happy-you-are-here-japanese-women-photographers-from-the-1950s-to-now-icp-new-york/"
+    },
+    {
+      "cat": "music",
+      "title": "Winter Jazzfest Brooklyn Marathon",
+      "body": "A Saturday jazz crawl across Williamsburg venues including Brooklyn Bowl and Arlo Williamsburg, with Sun Ra Arkestra and Brandee Younger.",
+      "meta": "Williamsburg venues · ticketed",
+      "place": "Brooklyn Bowl and more, Williamsburg",
+      "boro": "Brooklyn",
+      "day": "2027-01-16",
+      "until": "2027-01-16",
+      "url": "https://donyc.com/events/2027/1/16/winter-jazzfest-brooklyn-marathon-tickets"
+    },
+    {
+      "cat": "holiday",
+      "title": "Holiday Train Show at NYBG",
+      "body": "Model trains wind through botanical replicas of New York landmarks in the Bronx. Runs through Jan 10.",
+      "meta": "New York Botanical Garden · ticketed",
+      "place": "New York Botanical Garden, Bronx",
+      "boro": "the Bronx",
+      "day": "2027-01-01",
+      "until": "2027-01-10",
+      "url": "https://www.nyctourism.com/events/new-york-botanical-garden-holiday-train-show1"
     }
   ],
   "facts": [
