@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "headline": {
-    "title": "Polar Bear Plunge at Coney Island",
-    "body": "Thousands run into the Atlantic at Stillwell Avenue to start the year. Free to watch, and it usually runs late morning. Bring a warm coat.",
-    "meta": "Coney Island Beach · free",
-    "day": "2027-01-01",
-    "until": "2027-01-01",
-    "url": "https://www.nyctourism.com/events/coney-island-polar-bear-club-new-years-day-swim"
+    "title": "Lightscape, final weekend at the Botanic Garden",
+    "body": "A walk-through light show among the garden's trees ends Sunday, Jan 3. Book a timed ticket first, then bundle up for the trail.",
+    "meta": "Brooklyn Botanic Garden · timed tickets",
+    "day": "2027-01-02",
+    "until": "2027-01-03",
+    "url": "https://www.bbg.org/lightscape"
   },
   "picks": [
     {
@@ -16,31 +16,9 @@
       "meta": "Domino Park · ticketed, rentals extra",
       "place": "Domino Park, Williamsburg",
       "boro": "Brooklyn",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "until": "2027-02-21",
       "url": "https://dominopark.com/ice-skating"
-    },
-    {
-      "cat": "holiday",
-      "title": "Winter Lantern Festival in Queens",
-      "body": "Giant illuminated lantern displays at the Queens County Farm Museum, running through Jan 3. Timed tickets recommended.",
-      "meta": "Queens County Farm Museum · ticketed",
-      "place": "Queens County Farm Museum, Floral Park",
-      "boro": "Queens",
-      "day": "2027-01-01",
-      "until": "2027-01-03",
-      "url": "https://secretnyc.co/winter-lantern-festival-queens-county-farm-museum/"
-    },
-    {
-      "cat": "holiday",
-      "title": "Lightscape at the Botanic Garden",
-      "body": "A walk-through light show among the garden trees, open through Jan 3. Book a timed ticket first.",
-      "meta": "Brooklyn Botanic Garden · ticketed",
-      "place": "Brooklyn Botanic Garden, Prospect Heights",
-      "boro": "Brooklyn",
-      "day": "2027-01-01",
-      "until": "2027-01-03",
-      "url": "https://www.bbg.org/lightscape"
     },
     {
       "cat": "film",
@@ -60,7 +38,7 @@
       "meta": "MCNY · admission",
       "place": "Museum of the City of New York, East Harlem",
       "boro": "Manhattan",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "until": "2027-04-25",
       "url": "https://www.mcny.org/exhibitions/photography"
     },
@@ -71,7 +49,7 @@
       "meta": "Brooklyn Museum · admission",
       "place": "Brooklyn Museum, Prospect Heights",
       "boro": "Brooklyn",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "until": "2027-01-31",
       "url": "https://brooklynmuseum.org/exhibitions"
     },
@@ -82,7 +60,7 @@
       "meta": "ICP · admission",
       "place": "ICP, Lower East Side",
       "boro": "Manhattan",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "until": "2027-01-11",
       "url": "https://aperture.org/exhibitions/im-so-happy-you-are-here-japanese-women-photographers-from-the-1950s-to-now-icp-new-york/"
     },
@@ -98,42 +76,79 @@
       "url": "https://donyc.com/events/2027/1/16/winter-jazzfest-brooklyn-marathon-tickets"
     },
     {
+      "cat": "film",
+      "title": "Storaro: Writer of Light at Metrograph",
+      "body": "A retrospective of cinematographer Vittorio Storaro, with five of his Bertolucci films plus work for Coppola, Beatty and Argento.",
+      "meta": "Metrograph · tickets",
+      "place": "Metrograph, Lower East Side",
+      "boro": "Manhattan",
+      "day": "2027-01-08",
+      "until": "2027-01-14",
+      "url": "https://metrograph.com/events/"
+    },
+    {
+      "cat": "food",
+      "title": "McGolrick Park Farmers Market",
+      "body": "Greenpoint's Sunday market, listed as running year-round, 9 AM to 2 PM. A low-key way to start the week with local produce.",
+      "meta": "McGolrick Park · free entry",
+      "place": "McGolrick Park, Greenpoint",
+      "boro": "Brooklyn",
+      "day": "2027-01-03",
+      "time24": "09:00",
+      "timeText": "9:00 AM",
+      "until": "2027-01-09",
+      "url": "https://marketspread.com/market/8242/mcgolrick-parks-down-to-earth-farmers-market/"
+    },
+    {
       "cat": "holiday",
-      "title": "Holiday Train Show at NYBG",
-      "body": "Model trains wind through botanical replicas of New York landmarks in the Bronx. Runs through Jan 10.",
-      "meta": "New York Botanical Garden · ticketed",
-      "place": "New York Botanical Garden, Bronx",
-      "boro": "the Bronx",
-      "day": "2027-01-01",
-      "until": "2027-01-10",
-      "url": "https://www.nyctourism.com/events/new-york-botanical-garden-holiday-train-show1"
+      "title": "Three Kings Day at El Museo del Barrio",
+      "body": "The 49th annual parade and community celebration in East Harlem, with A Mano opening at the museum the same day.",
+      "meta": "El Museo del Barrio · free, register",
+      "place": "El Museo del Barrio, East Harlem",
+      "boro": "Manhattan",
+      "day": "2027-01-06",
+      "time24": "09:00",
+      "timeText": "9:00 AM",
+      "until": "2027-01-06",
+      "url": "https://elmuseo.org/event/family-program-49th-annual-three-kings-day-parade-and-community-celebration/"
+    },
+    {
+      "cat": "holiday",
+      "title": "Winter Lantern Festival in Queens",
+      "body": "Giant illuminated lantern displays at the Queens County Farm Museum. Last day is Jan 3, so tonight or tomorrow.",
+      "meta": "Queens County Farm Museum · ticketed",
+      "place": "Queens County Farm Museum, Floral Park",
+      "boro": "Queens",
+      "day": "2027-01-02",
+      "until": "2027-01-03",
+      "url": "https://secretnyc.co/winter-lantern-festival-queens-county-farm-museum/"
     }
   ],
   "facts": [
     {
       "c": "Greenpoint history",
-      "t": "The Eberhard Faber pencil complex took up two city blocks in Greenpoint and employed hundreds, many of them women. The factory closed in 1956 and was landmarked in 2007.",
-      "src": "https://greenpointers.com/2017/10/26/pencil-factory-landmarked-10-years-ago-month/"
+      "t": "The USS Monitor's hull rose in Greenpoint, but its armored turret came from Novelty Iron Works in Manhattan, then the only shop in the country able to bend plates that thick.",
+      "src": "https://en.wikipedia.org/wiki/USS_Monitor"
     }
   ],
   "countdowns": [
     {
-      "date": "2027-01-03",
-      "title": "Lightscape ends",
-      "body": "Last day for the Brooklyn Botanic Garden's light trail. Timed tickets only.",
-      "url": "https://www.bbg.org/lightscape"
+      "date": "2027-01-12",
+      "title": "Winter Jazzfest begins",
+      "body": "Eight nights across Manhattan and Brooklyn, Jan 12 to 19, with a Williamsburg marathon on Jan 16.",
+      "url": "https://secretnyc.co/winter-jazzfest-2027-manhattan-brooklyn-concerts/"
     },
     {
-      "date": "2027-01-10",
-      "title": "Holiday Train Show closes",
-      "body": "Last day of NYBG's model-train show in the Bronx.",
-      "url": "https://www.nybg.org/"
+      "date": "2027-01-19",
+      "title": "NYC Restaurant Week starts",
+      "body": "Prix-fixe menus through Feb 11. Reservations open Jan 6 at 10 AM.",
+      "url": "https://www.nyctourism.com/restaurant-week/"
     },
     {
-      "date": "2027-01-17",
-      "title": "Winter Jazzfest at Good Room",
-      "body": "Collective Resonance with Irreversible Entanglements at Good Room, Greenpoint. Doors 7 PM.",
-      "url": "https://donyc.com/events/2027/1/17/collective-resonance-featuring-bda-w-toribio-bring-dat-jazz-orchestra-irreversible-entanglements-blacks-myths-and-more-tickets"
+      "date": "2027-01-30",
+      "title": "Monitor launch anniversary",
+      "body": "The USS Monitor was launched from Greenpoint's Continental Iron Works on Jan 30, 1862.",
+      "url": "https://www.oceanexplorer.noaa.gov/explorations/monitor01/background/history/history.html"
     }
   ],
   "sources": [
@@ -146,10 +161,12 @@
     "https://bryantpark.org/amenities/bank-of-america-winter-village-at-bryant-park",
     "https://dominopark.com/ice-skating",
     "https://donyc.com/events/2027/1/17/collective-resonance-featuring-bda-w-toribio-bring-dat-jazz-orchestra-irreversible-entanglements-blacks-myths-and-more-tickets",
+    "https://elmuseo.org/event/family-program-49th-annual-three-kings-day-parade-and-community-celebration/",
     "https://en.wikipedia.org/wiki/Continental_Iron_Works",
     "https://en.wikipedia.org/wiki/Eberhard_Faber_Pencil_Factory",
     "https://en.wikipedia.org/wiki/Greenpoint_oil_spill",
     "https://en.wikipedia.org/wiki/Passaic-class_monitor",
+    "https://en.wikipedia.org/wiki/USS_Monitor",
     "https://events.extrachill.com/events/nye-dj-shannon-elephantglasses-hunnybunny-nishevitha-tee-em-dee-theoretic-ursula-at-jupiter-disco",
     "https://filmforum.org/",
     "https://filmforum.org/film/luchino-viscontis-linnocente",
@@ -162,7 +179,9 @@
     "https://higherpictures.com/press/curran-hatleberg-2/",
     "https://hyperallergic.com/hyperallergic-fall-2026-new-york-art-guide/",
     "https://ma.to/event/new-years-party-animals-2026-2027-31-dec-2026",
+    "https://ma.to/event/storaro-writer-of-light-08-jan-2027",
     "https://ma.to/event/vera-chytilova-x-4-12-dec-2026",
+    "https://marketspread.com/market/8242/mcgolrick-parks-down-to-earth-farmers-market/",
     "https://metrograph.com/events/",
     "https://metrograph.com/holidays-at-metrograph/",
     "https://nitehawkcinema.com/williamsburg/",
@@ -182,6 +201,7 @@
     "https://secretnyc.co/rockefeller-center-christmas-tree-2026-details/",
     "https://secretnyc.co/urbanspace-union-square-holiday-market-2026/",
     "https://secretnyc.co/what-to-do-this-weekend-nyc/",
+    "https://secretnyc.co/winter-jazzfest-2027-manhattan-brooklyn-concerts/",
     "https://secretnyc.co/winter-lantern-festival-queens-county-farm-museum/",
     "https://songkick.com/concerts/43320695-eloise-at-warsaw",
     "https://songkick.com/concerts/43499904-lucy-dacus-at-music-hall-of-williamsburg",
@@ -229,6 +249,8 @@
     "https://www.nyctourism.com/events/coney-island-polar-bear-club-new-years-day-swim",
     "https://www.nyctourism.com/events/kwanzaa-at-brooklyn-childrens-museum",
     "https://www.nyctourism.com/events/new-york-botanical-garden-holiday-train-show1",
+    "https://www.nyctourism.com/restaurant-week/",
+    "https://www.oceanexplorer.noaa.gov/explorations/monitor01/background/history/history.html",
     "https://www.prospectpark.org/new-years-eve-fireworks-in-prospect-park/",
     "https://www.screenslate.com/listings/2026-12-22",
     "https://www.songkick.com/concerts/43227827-they-are-gutting-a-body-of-water-at-warsaw",
